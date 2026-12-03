@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T11:42:00Z",
-  "slate_date": "2026-12-02",
+  "generated_at": "2026-12-03T15:46:40Z",
+  "slate_date": "2026-12-03",
   "slate_timezone": "America/Los_Angeles",
   "schema_version": "3.3",
   "sources": {
@@ -9,14 +9,14 @@
     "tigers_news": "https://www.mlb.com/tigers/feeds/news/rss.xml",
     "rockies_news": "https://www.mlb.com/rockies/feeds/news/rss.xml",
     "league_standings": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-02&hydrate=probablePitcher,team",
-    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-25&endDate=2026-12-02",
-    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-02&endDate=2026-12-04&hydrate=probablePitcher,team",
-    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-25&endDate=2026-12-02",
-    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-02&endDate=2026-12-04&hydrate=probablePitcher,team",
-    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-25&endDate=2026-12-02",
-    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-02&endDate=2026-12-04&hydrate=probablePitcher,team",
-    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-25&endDate=2026-12-02"
+    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-03&hydrate=probablePitcher,team",
+    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-26&endDate=2026-12-03",
+    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
+    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-26&endDate=2026-12-03",
+    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
+    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-26&endDate=2026-12-03",
+    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
+    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-26&endDate=2026-12-03"
   },
   "source_status": {
     "league_standings": "verified",
@@ -36,7 +36,7 @@
     "tigers_news": "verified",
     "rockies_news": "verified",
     "curated_news_mlb_com": "verified",
-    "curated_news_espn": "unverified",
+    "curated_news_espn": "verified",
     "curated_news_yahoo_sports": "verified",
     "bd_bets": "source_error"
   },
@@ -180,11 +180,11 @@
             "summary": ""
           },
           {
-            "headline": "Top 5 A's moments in Coliseum history",
-            "url": "https://www.mlb.com/athletics/news/athletics-top-moments-in-coliseum-history",
+            "headline": "10 biggest trades in Athletics history",
+            "url": "https://www.mlb.com/athletics/news/10-biggest-trades-in-oakland-a-s-history-c301037472",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2026-11-08T04:13:00Z",
+            "published_at": "2021-12-01T20:34:00Z",
             "summary": ""
           },
           {
@@ -196,11 +196,11 @@
             "summary": ""
           },
           {
-            "headline": "10 biggest trades in Athletics history",
-            "url": "https://www.mlb.com/athletics/news/10-biggest-trades-in-oakland-a-s-history-c301037472",
+            "headline": "Straight A's: Check out the 10 best moments in Athletics history",
+            "url": "https://www.mlb.com/athletics/news/top-moments-in-athletics-history",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2021-12-01T20:34:00Z",
+            "published_at": "2025-12-21T18:41:19Z",
             "summary": ""
           },
           {
@@ -394,96 +394,12 @@
     "news_items": [
       {
         "id": "yahoo_sports-3-1",
-        "headline": "If &#39;baseball is thriving&#39; why is MLB blowing itself up? Fans lose in lockout",
-        "url": "https://sports.yahoo.com/mlb/articles/baseball-thriving-why-mlb-blowing-110833175.html",
-        "source": "USA TODAY Sports",
-        "source_type": "rss",
-        "published_at": "2026-12-02T11:08:33Z",
-        "summary": "Rob Manfred said baseball is thriving, but then he shut it down. The players were locked out over a salary cap. The Brewers and fan show why its wrong.",
-        "teams": [
-          "athletics",
-          "brewers"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-2",
-        "headline": "How the MLB lockout could help \u2014 and hurt \u2014 the Dodgers",
-        "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-could-help-hurt-110000530.html",
-        "source": "LA Times",
-        "source_type": "rss",
-        "published_at": "2026-12-02T11:00:00Z",
-        "summary": "As major league baseball wades into an indefinite work stoppage, how will the latest lockout impact the Dodgers and how they manage their roster?",
-        "teams": [
-          "athletics",
-          "dodgers"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-3",
-        "headline": "Today on Pinstripe Alley \u2013 12/2/26",
-        "url": "https://sports.yahoo.com/mlb/articles/today-pinstripe-alley-12-2-110000572.html",
+        "headline": "Staring Out the Window Waiting for Talks",
+        "url": "https://sports.yahoo.com/mlb/articles/staring-window-waiting-talks-152943906.html",
         "source": "SB Nation",
         "source_type": "rss",
-        "published_at": "2026-12-02T11:00:00Z",
-        "summary": "Feel the silence.",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-4",
-        "headline": "These five MLB teams were biggest losers in pre-lockout gold rush",
-        "url": "https://sports.yahoo.com/mlb/articles/five-mlb-teams-were-biggest-105554607.html",
-        "source": "USA TODAY Sports",
-        "source_type": "rss",
-        "published_at": "2026-12-02T10:55:54Z",
-        "summary": "What were these MLB teams doing before the lockout? Fans don&#39;t get it.",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-5",
-        "headline": "Who should\u2019ve the Pirates taken instead of Henry Davis?",
-        "url": "https://sports.yahoo.com/mlb/articles/ve-pirates-taken-instead-henry-101406992.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-02T10:14:06Z",
-        "summary": "The Pirates held the first overall pick in 2021 and had the largest draft bonus pool in baseball",
-        "teams": [
-          "athletics",
-          "pirates"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-6",
-        "headline": "MLB lockout begins after failure to agree deal",
-        "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-begins-failure-agree-072905174.html",
-        "source": "BBC",
-        "source_type": "rss",
-        "published_at": "2026-12-02T07:29:05Z",
-        "summary": "The start of the 2027 Major League Baseball season is in doubt after owners and the players&#39; union fail to agree on a collective bargaining agreement.",
+        "published_at": "2026-12-03T15:29:43Z",
+        "summary": "Realistically, it will be some time before the owners and the players\u2019 union sit down and have meaningful discussions to end the lockout. It can be tempting to just delete the MLB App off your phone (at least shut off notifications for the time being!) and tune everything out. One might also consider taking the [\u2026]",
         "teams": [
           "athletics"
         ],
@@ -494,15 +410,233 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-7",
-        "headline": "Tuesday News prior to hypocrites locking players out",
-        "url": "https://sports.yahoo.com/mlb/articles/tuesday-news-prior-hypocrites-locking-071500220.html",
+        "id": "espn-2-1",
+        "headline": "What the MLB lockout means for the free agents left on the market",
+        "url": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-03T15:17:39Z",
+        "summary": "Didn't sign by Dec. 1? Here's what could be in store whenever baseball returns.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "espn-2-2",
+        "headline": "Who is still left to sign? Rankings, contract projections for top remaining free agents",
+        "url": "https://www.espn.com/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-03T15:17:39Z",
+        "summary": "Here's who's still available as the signings quickly came off the board before the lockout hit.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-2",
+        "headline": "Cubs BCB This Morning: A look back at MLB\u2019s previous labor stoppages",
+        "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-look-back-150000579.html",
         "source": "SB Nation",
         "source_type": "rss",
-        "published_at": "2026-12-02T07:15:00Z",
-        "summary": "Welcome to lockoutball. We didn\u2019t have to be here. But, ya know. But yesterday, some interesting things happened: \u2022 Mason Miller signed an extension with the Padres, for less dough than people expected. \u2022 Ty France signed an elaborate deal with them too, to stay in SD. \u2022 Aaron Civale is returning home to pitch with Boston. \u2022 Nick [\u2026]",
+        "published_at": "2026-12-03T15:00:00Z",
+        "summary": "What can we learn from the past?",
         "teams": [
           "athletics",
+          "cubs"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-3",
+        "headline": "Thursday Rockpile: The Rockies newfound starting depth allows them to triple-down on long relief",
+        "url": "https://sports.yahoo.com/mlb/articles/thursday-rockpile-rockies-newfound-starting-150000003.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-03T15:00:00Z",
+        "summary": "Instead of following the leaguewide trend towards shorter outings, the Rockies should embrace length",
+        "teams": [
+          "rockies"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-4",
+        "headline": "Elephant Rumblings: Rule 5 Draft Looks Dead This Year",
+        "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-rule-5-draft-150000046.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-03T15:00:00Z",
+        "summary": "MLB News Roundup",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-5",
+        "headline": "Mariners News: Jos\u00e9 Caballero, Carson Benge, and Triston Casas",
+        "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jos-caballero-carson-150000886.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-03T15:00:00Z",
+        "summary": "The MLBPA receives support from veterans of the sport\u2019s labor wars. Plus, other news from around baseball.",
+        "teams": [
+          "athletics",
+          "mariners"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-6",
+        "headline": "Royals sign reliever Steven Wilson to minor league deal",
+        "url": "https://sports.yahoo.com/mlb/articles/royals-sign-reliever-steven-wilson-145255910.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-03T14:52:55Z",
+        "summary": "Not all transactions are frozen!",
+        "teams": [
+          "royals"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-7",
+        "headline": "Dodger Stadium gondola project stays alive, but barely, after parks commission vote",
+        "url": "https://www.yahoo.com/news/us/articles/dodger-stadium-gondola-project-stays-144835886.html",
+        "source": "LA Times",
+        "source_type": "rss",
+        "published_at": "2026-12-03T14:48:35Z",
+        "summary": "After a spirited and often tense public meeting that lasted 12 hours, state parks commissioners voted 4-3 to approve the project.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-8",
+        "headline": "Guardians News: Catching Up",
+        "url": "https://sports.yahoo.com/mlb/articles/guardians-news-catching-142714002.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-03T14:27:14Z",
+        "summary": "News and Notes for Thursday, December 3rd, 2026",
+        "teams": [
+          "guardians"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "espn-2-3",
+        "headline": "Bonilla, Glavine among vets to pass on '94 lessons to current MLB players",
+        "url": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-03T13:28:27Z",
+        "summary": "Bobby Bonilla, Cecil Fielder and Tom Glavine talked to a group of 40 current MLB players, recounting their experiences from the strike-shortened 1994 season.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "espn-2-4",
+        "headline": "MLBPA head says players won't be bullied into accepting salary cap",
+        "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-03T13:28:27Z",
+        "summary": "Hours after MLB owners started a lockout, the head of the MLBPA vowed the union won't be bullied into accepting the owners' salary-cap proposal.",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "espn-2-5",
+        "headline": "MLB locks out players as Manfred, union clash over salary cap",
+        "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-03T13:28:27Z",
+        "summary": "MLB commissioner Rob Manfred and the players union traded barbs over the implementation of a salary cap shortly before the current CBA expired at midnight.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "espn-2-6",
+        "headline": "Manfred hopeful for '27 but notes players' lack of 'engagement' on cap proposal",
+        "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-03T13:28:27Z",
+        "summary": "MLB commissioner Rob Manfred expressed hope that a full season would be played in 2027 but noted that there's not been much engagement from the union on the topic of the salary cap.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "espn-2-7",
+        "headline": "Red Sox cut ties with Duran, ship OF to Padres for trio of prospects",
+        "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-03T13:28:27Z",
+        "summary": "The Padres acquired Jarren Duran from the Red Sox, who got back prospects Ryan Lynch, Kannon Kemp and Alex Conover.",
+        "teams": [
           "padres",
           "red sox"
         ],
@@ -513,16 +647,16 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-8",
-        "headline": "After Sunday\u2019s spending spree: What\u2019s next for the Padres?",
-        "url": "https://sports.yahoo.com/mlb/articles/sunday-spending-spree-next-padres-061500323.html",
-        "source": "SB Nation",
+        "id": "espn-2-8",
+        "headline": "Cashman reiterates Yankees' need for 3B, right-handed bat at catcher",
+        "url": "https://www.espn.com/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs",
+        "source": "MLB.com",
         "source_type": "rss",
-        "published_at": "2026-12-02T06:15:00Z",
-        "summary": "Ahead of the lockout, the Friars won the offseason by overhauling their roster.\ufeff",
+        "published_at": "2026-12-03T13:28:27Z",
+        "summary": "Yankees GM Brian Cashman reiterated Tuesday night that adding a third baseman and a right-handed-hitting catcher remain priorities.",
         "teams": [
           "athletics",
-          "padres"
+          "yankees"
         ],
         "players": [],
         "topics": [
@@ -691,58 +825,58 @@
       "UNVERIFIED: No probable matchup entries available."
     ],
     "transactions": [
-      "League tx: 2026-11-25: Naranjeros de Hermosillo activated RHP Augusto Mendieta from the reserve list.",
-      "League tx: 2026-11-25: San Francisco Giants signed free agent LHP Erik Rivera to a minor league contract.",
-      "League tx: 2026-11-25: Naranjeros de Hermosillo placed RHP Omar Munoz on the reserve list.",
-      "League tx: 2026-11-25: IF Elvin Carrillo assigned to Naranjeros de Hermosillo.",
-      "League tx: 2026-11-25: Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
-      "League tx: 2026-11-25: RHP Alexander Cornielle assigned to Durham Bulls.",
-      "League tx: 2026-11-25: San Diego Padres signed free agent C Nelson Quiroz to a minor league contract.",
-      "League tx: 2026-11-25: Detroit Tigers signed free agent LHP Jake Miller to a minor league contract.",
-      "League tx: 2026-11-25: Philadelphia Phillies signed free agent 3B Brett Harris to a minor league contract.",
-      "League tx: 2026-11-25: RHP Sandy Gaston assigned to Reno Aces.",
-      "League tx: 2026-11-25: New York Yankees signed free agent RHP Jonathan Lo\u00e1isiga.",
-      "League tx: 2026-11-25: New York Mets signed free agent C Hayden Senger to a minor league contract.",
-      "League tx: 2026-11-25: Naranjeros de Hermosillo activated 3B Miguel Guzman from the reserve list.",
-      "League tx: 2026-11-25: RHP Alejandro Chavez elected free agency.",
-      "League tx: 2026-11-25: Caneros de los Mochis activated LHP Alexander Armenta from the reserve list.",
-      "League tx: 2026-11-25: Criollos de Caguas activated RHP Tyler Myrick.",
-      "League tx: 2026-11-25: Seattle Mariners signed free agent SS Liover Peguero to a minor league contract.",
-      "League tx: 2026-11-25: RHP Houston Roth assigned to Las Vegas Aviators.",
-      "League tx: 2026-11-25: Jaguares de Nayarit activated RHP Jose Miranda from the reserve list.",
-      "League tx: 2026-11-25: Mayos de Navojoa placed RHP Gerardo Lopez on the reserve list.",
-      "League tx: 2026-11-25: SS Braden Shewmake assigned to Nashville Sounds.",
-      "League tx: 2026-11-25: Naranjeros de Hermosillo placed RHP Cristhofer Lozoya on the reserve list.",
-      "League tx: 2026-11-25: LHP Adam Seminaris assigned to Las Vegas Aviators.",
-      "League tx: 2026-11-25: C Darrien Miller assigned to Round Rock Express.",
-      "League tx: 2026-11-25: Perth Heat activated C Alex Clark from the reserve list.",
-      "League tx: 2026-11-25: New York Mets designated RHP Jack Anderson for assignment.",
-      "League tx: 2026-11-25: San Francisco Giants signed free agent LF Victor Bericoto to a minor league contract.",
-      "League tx: 2026-11-25: OF Ty Iddon assigned to Brisbane Bandits.",
-      "League tx: 2026-11-25: Jaguares de Nayarit placed RHP Obed Balderas on the reserve list.",
-      "League tx: 2026-11-25: Caneros de los Mochis activated SS Aaron Lugo from the reserve list.",
-      "League tx: 2026-11-25: Cincinnati Reds signed free agent C Tyler Stephenson.",
-      "League tx: 2026-11-25: Venados de Mazatlan activated LHP Guillermo Arvizu from the reserve list.",
-      "League tx: 2026-11-25: Los Angeles Dodgers signed free agent RHP Tink Hence to a minor league contract.",
-      "League tx: 2026-11-25: CF Brayan Buelvas assigned to Las Vegas Aviators.",
-      "League tx: 2026-11-25: RHP Bruno L\u00f3pez assigned to Iowa Cubs.",
-      "League tx: 2026-11-25: RHP Carlos Guzman assigned to Indianapolis Indians.",
-      "League tx: 2026-11-25: SS Jose Devers assigned to El Paso Chihuahuas.",
-      "League tx: 2026-11-25: Chicago Cubs signed free agent LHP Trevor Rogers.",
-      "League tx: 2026-11-25: Chicago Cubs signed free agent 3B Teruaki Sato.",
-      "League tx: 2026-11-25: Naranjeros de Hermosillo activated RHP Eduardo Vera from the reserve list.",
-      "League tx: 2026-11-25: IF Tomas Rivas assigned to DSL Royals Ventura.",
-      "League tx: 2026-11-25: Sydney Blue Sox placed RHP Liam Doolan on the temporarily inactive list.",
-      "League tx: 2026-11-25: Venados de Mazatlan placed RHP Fernando Olguin on the reserve list.",
-      "League tx: 2026-11-25: Algodoneros de Guasave placed LHP Carlos Vazquez on the reserve list.",
-      "League tx: 2026-11-25: RHP Hagen Danner assigned to Rochester Red Wings.",
-      "League tx: 2026-11-25: RF Bryce Johnson assigned to Round Rock Express.",
-      "League tx: 2026-11-25: 1B Cameron Tilly assigned to Brisbane Bandits.",
-      "League tx: 2026-11-25: Venados de Mazatlan activated SS Santiago Gomez from the reserve list.",
-      "League tx: 2026-11-25: Venados de Mazatlan activated RHP Hendrick Briones from the reserve list.",
-      "League tx: 2026-11-25: Algodoneros de Guasave activated LHP Christian Lopez from the reserve list."
+      "League tx: 2026-11-26: RHP Matt Sauer assigned to Sugar Land Space Cowboys.",
+      "League tx: 2026-11-26: RHP CJ Van Eyk assigned to Louisville Bats.",
+      "League tx: 2026-11-26: Algodoneros de Guasave activated C Carlos Garzon from the reserve list.",
+      "League tx: 2026-11-26: C Andy Yerzy assigned to Columbus Clippers.",
+      "League tx: 2026-11-26: Brisbane Bandits activated IF Eli Nilsson from the reserve list.",
+      "League tx: 2026-11-26: Naranjeros de Hermosillo activated RF Luis Gonz\u00e1lez from the reserve list.",
+      "League tx: 2026-11-26: Los Angeles Dodgers signed free agent RHP Benito Bull to a minor league contract.",
+      "League tx: 2026-11-26: Cincinnati Reds signed free agent RHP CJ Van Eyk to a minor league contract.",
+      "League tx: 2026-11-26: Jaguares de Nayarit activated RHP Obed Balderas from the reserve list.",
+      "League tx: 2026-11-26: Caneros de los Mochis placed LHP Alexander Armenta on the reserve list.",
+      "League tx: 2026-11-26: Algodoneros de Guasave placed RHP Tadeo Sanchez on the reserve list.",
+      "League tx: 2026-11-26: 1B Eric Wagaman assigned to Oklahoma City Comets.",
+      "League tx: 2026-11-26: C Nelson Quiroz assigned to El Paso Chihuahuas.",
+      "League tx: 2026-11-26: Charros de Jalisco placed C Jorge Hernandez on the reserve list.",
+      "League tx: 2026-11-26: LF Rhylan Thomas assigned to Buffalo Bisons.",
+      "League tx: 2026-11-26: Algodoneros de Guasave placed C Alberto Barriga on the reserve list.",
+      "League tx: 2026-11-26: RHP Gerardo Gutierrez assigned to Algodoneros de Guasave.",
+      "League tx: 2026-11-26: SS Liover Peguero assigned to Tacoma Rainiers.",
+      "League tx: 2026-11-26: LF Victor Bericoto assigned to Sacramento River Cats.",
+      "League tx: 2026-11-26: Pittsburgh Pirates signed free agent C Yohel Pozo to a minor league contract.",
+      "League tx: 2026-11-26: CF Michael Helman assigned to Gwinnett Stripers.",
+      "League tx: 2026-11-26: RHP Ryan Harvey assigned to St. Paul Saints.",
+      "League tx: 2026-11-26: Naranjeros de Hermosillo placed IF Elvin Carrillo on the reserve list.",
+      "League tx: 2026-11-26: Algodoneros de Guasave activated RHP Joel Rangel from the reserve list.",
+      "League tx: 2026-11-26: Jaguares de Nayarit placed RHP Edwin Zamudio on the reserve list.",
+      "League tx: 2026-11-26: C Carlos Mart\u00ednez assigned to Estrellas Orientales.",
+      "League tx: 2026-11-26: CF Kenedy Corona assigned to Sacramento River Cats.",
+      "League tx: 2026-11-26: RHP Ronald Bola\u00f1os assigned to Yaquis de Obregon.",
+      "League tx: 2026-11-26: RHP Connor Sadzeck assigned to Yaquis de Obregon.",
+      "League tx: 2026-11-26: SS Leo Balcazar assigned to Louisville Bats.",
+      "League tx: 2026-11-26: RHP Andrew Hoffmann assigned to Lehigh Valley IronPigs.",
+      "League tx: 2026-11-26: RHP Yeuris Jimenez assigned to Buffalo Bisons.",
+      "League tx: 2026-11-26: RHP Mois\u00e9s Chace assigned to Lehigh Valley IronPigs.",
+      "League tx: 2026-11-26: LHP Erik Rivera assigned to Sacramento River Cats.",
+      "League tx: 2026-11-26: RHP Luis Curvelo assigned to Rochester Red Wings.",
+      "League tx: 2026-11-26: Algodoneros de Guasave activated RHP Josue Gomez from the reserve list.",
+      "League tx: 2026-11-26: LHP Alejandro Carrillo assigned to Venados de Mazatlan.",
+      "League tx: 2026-11-26: SS Trey Sweeney assigned to Toledo Mud Hens.",
+      "League tx: 2026-11-26: Naranjeros de Hermosillo placed RHP Augusto Mendieta on the reserve list.",
+      "League tx: 2026-11-26: Yaquis de Obregon placed 3B Tomoya Inoue on the reserve list.",
+      "League tx: 2026-11-26: Venados de Mazatlan placed LHP Guillermo Arvizu on the reserve list.",
+      "League tx: 2026-11-26: RHP Tink Hence assigned to Oklahoma City Comets.",
+      "League tx: 2026-11-26: Washington Nationals signed free agent LHP A.J. Puk.",
+      "League tx: 2026-11-26: Caneros de los Mochis activated RHP Jesus Gamez from the reserve list.",
+      "League tx: 2026-11-26: Yaquis de Obregon placed LHP Jes\u00fas Broca on the reserve list.",
+      "League tx: 2026-11-26: C Hayden Senger assigned to Syracuse Mets.",
+      "League tx: 2026-11-26: 3B Brett Harris assigned to Lehigh Valley IronPigs.",
+      "League tx: 2026-11-26: Charros de Jalisco activated SS Mateo Gil from the reserve list.",
+      "League tx: 2026-11-26: C Yohel Pozo assigned to Indianapolis Indians.",
+      "League tx: 2026-11-26: Caneros de los Mochis activated RHP Victor Garcia from the reserve list."
     ],
-    "transactions_total": 491,
+    "transactions_total": 590,
     "debug": {
       "standings": [
         "rows=30"
@@ -751,7 +885,7 @@
         "games=0"
       ],
       "transactions": [
-        "transactions=491"
+        "transactions=590"
       ]
     }
   },
@@ -764,7 +898,7 @@
         "Athletics tx: 2026-11-30: Athletics designated LHP Joe Rock for assignment.",
         "Athletics tx: 2026-11-30: Athletics activated RHP Robert Stock.",
         "Athletics tx: 2026-11-30: Athletics claimed RHP Robert Stock off waivers from New York Mets.",
-        "Athletics tx: 2026-12-01: Athletics activated LHP Gage Jump."
+        "Athletics tx: 2026-12-01: Athletics signed free agent 2B Isiah Kiner-Falefa."
       ],
       "unverified_notes": [
         "UNVERIFIED: No scheduled game found for teamId=133 in window."
@@ -789,7 +923,7 @@
           "games=0"
         ],
         "athletics_transactions": [
-          "transactions=6"
+          "transactions=7"
         ]
       }
     },
@@ -798,9 +932,9 @@
       "emotion": "Measured",
       "verified_notes": [
         "Standings: Rockies: 58-104 (PCT .358, GB 42.0) [Division]",
-        "Colorado Rockies tx: 2026-11-27: Colorado Rockies designated LHP Hayden Harris for assignment.",
-        "Colorado Rockies tx: 2026-11-27: RHP Gabriel Hughes changed number to 45.",
         "Colorado Rockies tx: 2026-11-27: Colorado Rockies signed free agent LHP David Peterson.",
+        "Colorado Rockies tx: 2026-11-27: RHP Gabriel Hughes changed number to 45.",
+        "Colorado Rockies tx: 2026-11-27: Colorado Rockies designated LHP Hayden Harris for assignment.",
         "Colorado Rockies tx: 2026-11-29: Colorado Rockies designated RHP Jeff Criswell for assignment."
       ],
       "unverified_notes": [
@@ -826,7 +960,7 @@
           "games=0"
         ],
         "rockies_transactions": [
-          "transactions=11"
+          "transactions=12"
         ]
       }
     },
@@ -835,9 +969,9 @@
       "emotion": "Measured",
       "verified_notes": [
         "Standings: Tigers: 76-86 (PCT .469, GB 9.0) [Division]",
-        "Detroit Tigers tx: 2026-11-25: Detroit Tigers signed free agent SS Trey Sweeney to a minor league contract.",
-        "Detroit Tigers tx: 2026-11-25: Detroit Tigers signed free agent LHP Jake Miller to a minor league contract.",
         "Detroit Tigers tx: 2026-11-27: Detroit Tigers signed free agent SS Ha-Seong Kim.",
+        "Detroit Tigers tx: 2026-11-27: Detroit Tigers designated RHP Beau Brieske for assignment.",
+        "Detroit Tigers tx: 2026-11-27: Detroit Tigers designated SS Tsung-Che Cheng for assignment.",
         "Detroit Tigers tx: 2026-11-27: Detroit Tigers signed free agent RHP Luis Gil."
       ],
       "unverified_notes": [
@@ -863,7 +997,7 @@
           "games=0"
         ],
         "tigers_transactions": [
-          "transactions=10"
+          "transactions=12"
         ]
       }
     }
@@ -888,7 +1022,7 @@
         "unverified_sample": []
       },
       "league_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-02&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-03&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -901,19 +1035,19 @@
         ]
       },
       "league_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-25&endDate=2026-12-02",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-26&endDate=2026-12-03",
         "status": "verified",
         "debug": [
-          "transactions=491"
+          "transactions=590"
         ],
-        "verified_count": 491,
+        "verified_count": 590,
         "unverified_count": 0,
         "verified_sample": [
-          "League tx: 2026-11-25: Naranjeros de Hermosillo activated RHP Augusto Mendieta from the reserve list.",
-          "League tx: 2026-11-25: San Francisco Giants signed free agent LHP Erik Rivera to a minor league contract.",
-          "League tx: 2026-11-25: Naranjeros de Hermosillo placed RHP Omar Munoz on the reserve list.",
-          "League tx: 2026-11-25: IF Elvin Carrillo assigned to Naranjeros de Hermosillo.",
-          "League tx: 2026-11-25: Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract."
+          "League tx: 2026-11-26: RHP Matt Sauer assigned to Sugar Land Space Cowboys.",
+          "League tx: 2026-11-26: RHP CJ Van Eyk assigned to Louisville Bats.",
+          "League tx: 2026-11-26: Algodoneros de Guasave activated C Carlos Garzon from the reserve list.",
+          "League tx: 2026-11-26: C Andy Yerzy assigned to Columbus Clippers.",
+          "League tx: 2026-11-26: Brisbane Bandits activated IF Eli Nilsson from the reserve list."
         ],
         "unverified_sample": []
       },
@@ -931,7 +1065,7 @@
         "unverified_sample": []
       },
       "athletics_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-02&endDate=2026-12-04&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -944,18 +1078,18 @@
         ]
       },
       "athletics_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-25&endDate=2026-12-02",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-26&endDate=2026-12-03",
         "status": "verified",
         "debug": [
-          "transactions=6"
+          "transactions=7"
         ],
-        "verified_count": 6,
+        "verified_count": 7,
         "unverified_count": 0,
         "verified_sample": [
           "Athletics tx: 2026-11-30: Athletics designated LHP Joe Rock for assignment.",
           "Athletics tx: 2026-11-30: Athletics activated RHP Robert Stock.",
           "Athletics tx: 2026-11-30: Athletics claimed RHP Robert Stock off waivers from New York Mets.",
-          "Athletics tx: 2026-12-01: Athletics activated LHP Gage Jump.",
+          "Athletics tx: 2026-12-01: Athletics signed free agent 2B Isiah Kiner-Falefa.",
           "Athletics tx: 2026-12-01: Athletics designated RF Carlos Cortes for assignment."
         ],
         "unverified_sample": []
@@ -974,7 +1108,7 @@
         "unverified_sample": []
       },
       "rockies_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-02&endDate=2026-12-04&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -987,17 +1121,17 @@
         ]
       },
       "rockies_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-25&endDate=2026-12-02",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-26&endDate=2026-12-03",
         "status": "verified",
         "debug": [
-          "transactions=11"
+          "transactions=12"
         ],
-        "verified_count": 11,
+        "verified_count": 12,
         "unverified_count": 0,
         "verified_sample": [
-          "Colorado Rockies tx: 2026-11-27: Colorado Rockies designated LHP Hayden Harris for assignment.",
-          "Colorado Rockies tx: 2026-11-27: RHP Gabriel Hughes changed number to 45.",
           "Colorado Rockies tx: 2026-11-27: Colorado Rockies signed free agent LHP David Peterson.",
+          "Colorado Rockies tx: 2026-11-27: RHP Gabriel Hughes changed number to 45.",
+          "Colorado Rockies tx: 2026-11-27: Colorado Rockies designated LHP Hayden Harris for assignment.",
           "Colorado Rockies tx: 2026-11-29: Colorado Rockies designated RHP Jeff Criswell for assignment.",
           "Colorado Rockies tx: 2026-11-29: Colorado Rockies signed free agent LHP Patrick Sandoval."
         ],
@@ -1017,7 +1151,7 @@
         "unverified_sample": []
       },
       "tigers_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-02&endDate=2026-12-04&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1030,19 +1164,19 @@
         ]
       },
       "tigers_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-25&endDate=2026-12-02",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-26&endDate=2026-12-03",
         "status": "verified",
         "debug": [
-          "transactions=10"
+          "transactions=12"
         ],
-        "verified_count": 10,
+        "verified_count": 12,
         "unverified_count": 0,
         "verified_sample": [
-          "Detroit Tigers tx: 2026-11-25: Detroit Tigers signed free agent SS Trey Sweeney to a minor league contract.",
-          "Detroit Tigers tx: 2026-11-25: Detroit Tigers signed free agent LHP Jake Miller to a minor league contract.",
           "Detroit Tigers tx: 2026-11-27: Detroit Tigers signed free agent SS Ha-Seong Kim.",
+          "Detroit Tigers tx: 2026-11-27: Detroit Tigers designated RHP Beau Brieske for assignment.",
+          "Detroit Tigers tx: 2026-11-27: Detroit Tigers designated SS Tsung-Che Cheng for assignment.",
           "Detroit Tigers tx: 2026-11-27: Detroit Tigers signed free agent RHP Luis Gil.",
-          "Detroit Tigers tx: 2026-11-27: Detroit Tigers designated SS Tsung-Che Cheng for assignment."
+          "Detroit Tigers tx: 2026-11-28: Detroit Tigers signed free agent RHP Dylan Ross to a minor league contract."
         ],
         "unverified_sample": []
       },
@@ -1113,16 +1247,16 @@
       },
       "curated_news_espn": {
         "url": "https://www.espn.com/espn/rss/mlb/news",
-        "status": "unverified",
+        "status": "verified",
         "debug": [
-          "empty_response"
+          "items=8"
         ],
-        "verified_count": 0,
-        "unverified_count": 1,
-        "verified_sample": [],
-        "unverified_sample": [
-          "UNVERIFIED: News feed response was empty."
-        ]
+        "verified_count": 1,
+        "unverified_count": 0,
+        "verified_sample": [
+          "News items: 8"
+        ],
+        "unverified_sample": []
       },
       "curated_news_yahoo_sports": {
         "url": "https://sports.yahoo.com/mlb/rss.xml",
@@ -1149,7 +1283,7 @@
         "unverified_sample": []
       }
     },
-    "generated_utc": "2026-12-02T11:42:00Z"
+    "generated_utc": "2026-12-03T15:46:40Z"
   },
   "bd_bets": {
     "generated_at": "",
