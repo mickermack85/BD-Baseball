@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T15:46:40Z",
-  "slate_date": "2026-12-03",
+  "generated_at": "2026-12-04T09:07:18Z",
+  "slate_date": "2026-12-04",
   "slate_timezone": "America/Los_Angeles",
   "schema_version": "3.3",
   "sources": {
@@ -9,14 +9,14 @@
     "tigers_news": "https://www.mlb.com/tigers/feeds/news/rss.xml",
     "rockies_news": "https://www.mlb.com/rockies/feeds/news/rss.xml",
     "league_standings": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-03&hydrate=probablePitcher,team",
-    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-26&endDate=2026-12-03",
-    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
-    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-26&endDate=2026-12-03",
-    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
-    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-26&endDate=2026-12-03",
-    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
-    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-26&endDate=2026-12-03"
+    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-04&hydrate=probablePitcher,team",
+    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-27&endDate=2026-12-04",
+    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-04&endDate=2026-12-06&hydrate=probablePitcher,team",
+    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-27&endDate=2026-12-04",
+    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-04&endDate=2026-12-06&hydrate=probablePitcher,team",
+    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-27&endDate=2026-12-04",
+    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-04&endDate=2026-12-06&hydrate=probablePitcher,team",
+    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-27&endDate=2026-12-04"
   },
   "source_status": {
     "league_standings": "verified",
@@ -36,7 +36,7 @@
     "tigers_news": "verified",
     "rockies_news": "verified",
     "curated_news_mlb_com": "verified",
-    "curated_news_espn": "verified",
+    "curated_news_espn": "unverified",
     "curated_news_yahoo_sports": "verified",
     "bd_bets": "source_error"
   },
@@ -44,43 +44,51 @@
     "league_news": {
       "items": [
         {
-          "headline": "A letter to baseball fans from Commissioner Rob Manfred",
-          "url": "https://www.mlb.com/news/commissioner-letter-to-fans-december-2026",
+          "headline": "Baker's illustrious r\u00e9sum\u00e9 boasts clear case for Cooperstown",
+          "url": "https://www.mlb.com/news/dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-02T00:00:12Z",
+          "published_at": "2026-11-06T14:16:48Z",
           "summary": ""
         },
         {
-          "headline": "Without agreement on new CBA, MLB commences lockout",
-          "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+          "headline": "Lester lands on HOF ballot with interesting choice for voters",
+          "url": "https://www.mlb.com/news/jon-lester-case-for-baseball-hall-of-fame",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-02T05:01:00Z",
+          "published_at": "2026-11-16T17:06:29Z",
           "summary": ""
         },
         {
-          "headline": "FAQ on CBA negotiations between MLB and MLBPA",
-          "url": "https://www.mlb.com/news/why-is-there-a-lockout-in-mlb-2026-27",
+          "headline": "1 memorable cult hero from every team",
+          "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-02T05:05:34Z",
+          "published_at": "2026-11-16T19:23:00Z",
           "summary": ""
         },
         {
-          "headline": "A note about our website content",
-          "url": "https://www.mlb.com/news/a-note-about-our-website-content",
+          "headline": "The best baseball players born on Dec. 4",
+          "url": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-02T05:01:00Z",
+          "published_at": "2026-12-04T05:00:00Z",
           "summary": ""
         },
         {
-          "headline": "More CBA updates and information",
-          "url": "https://www.mlb.com/level-the-playing-field",
+          "headline": "Australian Baseball League now available on MLB.TV",
+          "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-02T05:05:26Z",
+          "published_at": "2026-12-02T05:30:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "10 moments that defined Lee Smith's career",
+          "url": "https://www.mlb.com/news/lee-smith-top-career-moments",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-04T04:23:00Z",
           "summary": ""
         },
         {
@@ -114,14 +122,6 @@
           "source_type": "rss",
           "published_at": "2026-12-01T18:31:00Z",
           "summary": ""
-        },
-        {
-          "headline": "Play Daily Walkoff: Trivia about your favorite team, 7 days a week",
-          "url": "https://www.mlb.com/news/daily-walkoff-trivia-about-your-favorite-team",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-02T05:30:00Z",
-          "summary": ""
         }
       ],
       "source_health": {
@@ -131,46 +131,6 @@
     "teams": {
       "athletics": {
         "items": [
-          {
-            "headline": "A letter to baseball fans from Commissioner Rob Manfred",
-            "url": "https://www.mlb.com/athletics/news/commissioner-letter-to-fans-december-2026",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T00:00:12Z",
-            "summary": ""
-          },
-          {
-            "headline": "Without agreement on new CBA, MLB commences lockout",
-            "url": "https://www.mlb.com/athletics/news/mlb-lockout-begins-december-2-2026",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:01:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "FAQ on CBA negotiations between MLB and MLBPA",
-            "url": "https://www.mlb.com/athletics/news/why-is-there-a-lockout-in-mlb-2026-27",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:05:34Z",
-            "summary": ""
-          },
-          {
-            "headline": "A note about our website content",
-            "url": "https://www.mlb.com/athletics/news/a-note-about-our-website-content",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:01:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "More CBA updates and information",
-            "url": "https://www.mlb.com/level-the-playing-field",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:05:26Z",
-            "summary": ""
-          },
           {
             "headline": "The best A's player to wear each number",
             "url": "https://www.mlb.com/athletics/news/best-a-s-players-by-uniform-number",
@@ -188,11 +148,11 @@
             "summary": ""
           },
           {
-            "headline": "Solve today's A's trivia puzzle",
-            "url": "https://www.mlb.com/app/atbat/athletics/daily-walkoff",
+            "headline": "FAQ on CBA negotiations between MLB and MLBPA",
+            "url": "https://www.mlb.com/athletics/news/why-is-there-a-lockout-in-mlb-2026-27",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2025-11-25T17:36:28Z",
+            "published_at": "2026-12-02T05:05:34Z",
             "summary": ""
           },
           {
@@ -204,11 +164,27 @@
             "summary": ""
           },
           {
+            "headline": "Solve today's A's trivia puzzle",
+            "url": "https://www.mlb.com/app/atbat/athletics/daily-walkoff",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2025-11-25T17:36:28Z",
+            "summary": ""
+          },
+          {
             "headline": "Athletics' all-time retired numbers",
             "url": "https://www.mlb.com/athletics/news/athletics-retired-numbers-c300537548",
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2022-09-12T02:20:00Z",
+            "summary": ""
+          },
+          {
+            "headline": "10 players you forgot were A's",
+            "url": "https://www.mlb.com/athletics/news/10-players-you-forgot-were-athletics-c303623666",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2021-12-01T20:37:00Z",
             "summary": ""
           }
         ],
@@ -218,46 +194,6 @@
       },
       "tigers": {
         "items": [
-          {
-            "headline": "A letter to baseball fans from Commissioner Rob Manfred",
-            "url": "https://www.mlb.com/tigers/news/commissioner-letter-to-fans-december-2026",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T00:00:12Z",
-            "summary": ""
-          },
-          {
-            "headline": "Without agreement on new CBA, MLB commences lockout",
-            "url": "https://www.mlb.com/tigers/news/mlb-lockout-begins-december-2-2026",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:01:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "FAQ on CBA negotiations between MLB and MLBPA",
-            "url": "https://www.mlb.com/tigers/news/why-is-there-a-lockout-in-mlb-2026-27",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:05:34Z",
-            "summary": ""
-          },
-          {
-            "headline": "A note about our website content",
-            "url": "https://www.mlb.com/tigers/news/a-note-about-our-website-content",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:01:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "More CBA updates and information",
-            "url": "https://www.mlb.com/level-the-playing-field",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:05:26Z",
-            "summary": ""
-          },
           {
             "headline": "Best Tigers of all time, by uniform number",
             "url": "https://www.mlb.com/tigers/news/best-tigers-players-by-uniform-number",
@@ -275,11 +211,11 @@
             "summary": ""
           },
           {
-            "headline": "Solve today's Tigers trivia puzzle",
-            "url": "https://www.mlb.com/app/atbat/tigers/daily-walkoff",
+            "headline": "FAQ on CBA negotiations between MLB and MLBPA",
+            "url": "https://www.mlb.com/tigers/news/why-is-there-a-lockout-in-mlb-2026-27",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2026-02-03T15:17:52Z",
+            "published_at": "2026-12-02T05:05:34Z",
             "summary": ""
           },
           {
@@ -291,11 +227,27 @@
             "summary": ""
           },
           {
+            "headline": "Solve today's Tigers trivia puzzle",
+            "url": "https://www.mlb.com/app/atbat/tigers/daily-walkoff",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-02-03T15:17:52Z",
+            "summary": ""
+          },
+          {
             "headline": "Tigers' all-time retired numbers",
             "url": "https://www.mlb.com/tigers/news/tigers-retired-numbers-c299380966",
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-11-20T21:21:00Z",
+            "summary": ""
+          },
+          {
+            "headline": "10 players you forgot were once Tigers",
+            "url": "https://www.mlb.com/tigers/news/10-players-you-forgot-were-tigers-c303629370",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2021-12-01T17:47:00Z",
             "summary": ""
           }
         ],
@@ -305,46 +257,6 @@
       },
       "rockies": {
         "items": [
-          {
-            "headline": "A letter to baseball fans from Commissioner Rob Manfred",
-            "url": "https://www.mlb.com/rockies/news/commissioner-letter-to-fans-december-2026",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T00:00:12Z",
-            "summary": ""
-          },
-          {
-            "headline": "Without agreement on new CBA, MLB commences lockout",
-            "url": "https://www.mlb.com/rockies/news/mlb-lockout-begins-december-2-2026",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:01:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "FAQ on CBA negotiations between MLB and MLBPA",
-            "url": "https://www.mlb.com/rockies/news/why-is-there-a-lockout-in-mlb-2026-27",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:05:34Z",
-            "summary": ""
-          },
-          {
-            "headline": "A note about our website content",
-            "url": "https://www.mlb.com/rockies/news/a-note-about-our-website-content",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:01:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "More CBA updates and information",
-            "url": "https://www.mlb.com/level-the-playing-field",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-02T05:05:26Z",
-            "summary": ""
-          },
           {
             "headline": "Best Rockies to wear each uniform number",
             "url": "https://www.mlb.com/rockies/news/best-rockies-player-by-uniform-number",
@@ -362,11 +274,11 @@
             "summary": ""
           },
           {
-            "headline": "Solve today's Rockies trivia puzzle",
-            "url": "https://www.mlb.com/app/atbat/rockies/daily-walkoff",
+            "headline": "FAQ on CBA negotiations between MLB and MLBPA",
+            "url": "https://www.mlb.com/rockies/news/why-is-there-a-lockout-in-mlb-2026-27",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2026-02-03T16:22:09Z",
+            "published_at": "2026-12-02T05:05:34Z",
             "summary": ""
           },
           {
@@ -378,11 +290,27 @@
             "summary": ""
           },
           {
+            "headline": "Solve today's Rockies trivia puzzle",
+            "url": "https://www.mlb.com/app/atbat/rockies/daily-walkoff",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-02-03T16:22:09Z",
+            "summary": ""
+          },
+          {
             "headline": "Top-tier duo make up Rox retired numbers",
             "url": "https://www.mlb.com/rockies/news/colorado-rockies-retired-numbers-c300199110",
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2021-12-01T23:38:00Z",
+            "summary": ""
+          },
+          {
+            "headline": "10 players you forgot were Rockies",
+            "url": "https://www.mlb.com/rockies/news/10-players-you-forgot-were-rockies-c303625728",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2021-12-02T01:20:00Z",
             "summary": ""
           }
         ],
@@ -393,267 +321,30 @@
     },
     "news_items": [
       {
+        "id": "mlb_com-1-4",
+        "headline": "The best baseball players born on Dec. 4",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-4",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-04T05:00:00Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
         "id": "yahoo_sports-3-1",
-        "headline": "Staring Out the Window Waiting for Talks",
-        "url": "https://sports.yahoo.com/mlb/articles/staring-window-waiting-talks-152943906.html",
+        "headline": "Yankees news: New York adds outfielder on minor league deal",
+        "url": "https://sports.yahoo.com/mlb/articles/yankees-news-york-adds-outfielder-050000161.html",
         "source": "SB Nation",
         "source_type": "rss",
-        "published_at": "2026-12-03T15:29:43Z",
-        "summary": "Realistically, it will be some time before the owners and the players\u2019 union sit down and have meaningful discussions to end the lockout. It can be tempting to just delete the MLB App off your phone (at least shut off notifications for the time being!) and tune everything out. One might also consider taking the [\u2026]",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-1",
-        "headline": "What the MLB lockout means for the free agents left on the market",
-        "url": "https://www.espn.com/mlb/story/_/id/50647164/lockout-impact-remaining-free-agents-market",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T15:17:39Z",
-        "summary": "Didn't sign by Dec. 1? Here's what could be in store whenever baseball returns.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-2",
-        "headline": "Who is still left to sign? Rankings, contract projections for top remaining free agents",
-        "url": "https://www.espn.com/mlb/story/_/id/50644599/rankings-contract-projections-remaining-mlb-free-agents",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T15:17:39Z",
-        "summary": "Here's who's still available as the signings quickly came off the board before the lockout hit.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-2",
-        "headline": "Cubs BCB This Morning: A look back at MLB\u2019s previous labor stoppages",
-        "url": "https://sports.yahoo.com/mlb/articles/cubs-bcb-morning-look-back-150000579.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-03T15:00:00Z",
-        "summary": "What can we learn from the past?",
-        "teams": [
-          "athletics",
-          "cubs"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-3",
-        "headline": "Thursday Rockpile: The Rockies newfound starting depth allows them to triple-down on long relief",
-        "url": "https://sports.yahoo.com/mlb/articles/thursday-rockpile-rockies-newfound-starting-150000003.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-03T15:00:00Z",
-        "summary": "Instead of following the leaguewide trend towards shorter outings, the Rockies should embrace length",
-        "teams": [
-          "rockies"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-4",
-        "headline": "Elephant Rumblings: Rule 5 Draft Looks Dead This Year",
-        "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-rule-5-draft-150000046.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-03T15:00:00Z",
-        "summary": "MLB News Roundup",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-5",
-        "headline": "Mariners News: Jos\u00e9 Caballero, Carson Benge, and Triston Casas",
-        "url": "https://sports.yahoo.com/mlb/articles/mariners-news-jos-caballero-carson-150000886.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-03T15:00:00Z",
-        "summary": "The MLBPA receives support from veterans of the sport\u2019s labor wars. Plus, other news from around baseball.",
-        "teams": [
-          "athletics",
-          "mariners"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-6",
-        "headline": "Royals sign reliever Steven Wilson to minor league deal",
-        "url": "https://sports.yahoo.com/mlb/articles/royals-sign-reliever-steven-wilson-145255910.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-03T14:52:55Z",
-        "summary": "Not all transactions are frozen!",
-        "teams": [
-          "royals"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-7",
-        "headline": "Dodger Stadium gondola project stays alive, but barely, after parks commission vote",
-        "url": "https://www.yahoo.com/news/us/articles/dodger-stadium-gondola-project-stays-144835886.html",
-        "source": "LA Times",
-        "source_type": "rss",
-        "published_at": "2026-12-03T14:48:35Z",
-        "summary": "After a spirited and often tense public meeting that lasted 12 hours, state parks commissioners voted 4-3 to approve the project.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-8",
-        "headline": "Guardians News: Catching Up",
-        "url": "https://sports.yahoo.com/mlb/articles/guardians-news-catching-142714002.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-03T14:27:14Z",
-        "summary": "News and Notes for Thursday, December 3rd, 2026",
-        "teams": [
-          "guardians"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-3",
-        "headline": "Bonilla, Glavine among vets to pass on '94 lessons to current MLB players",
-        "url": "https://www.espn.com/mlb/story/_/id/50666972/veterans-94-mlb-strike-impart-wisdom-current-players",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T13:28:27Z",
-        "summary": "Bobby Bonilla, Cecil Fielder and Tom Glavine talked to a group of 40 current MLB players, recounting their experiences from the strike-shortened 1994 season.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-4",
-        "headline": "MLBPA head says players won't be bullied into accepting salary cap",
-        "url": "https://www.espn.com/mlb/story/_/id/50665111/mlbpa-says-bullied-salary-cap-amid-lockout",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T13:28:27Z",
-        "summary": "Hours after MLB owners started a lockout, the head of the MLBPA vowed the union won't be bullied into accepting the owners' salary-cap proposal.",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-5",
-        "headline": "MLB locks out players as Manfred, union clash over salary cap",
-        "url": "https://www.espn.com/mlb/story/_/id/50657752/mlb-lock-players-reaching-impasse-salary-cap",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T13:28:27Z",
-        "summary": "MLB commissioner Rob Manfred and the players union traded barbs over the implementation of a salary cap shortly before the current CBA expired at midnight.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-6",
-        "headline": "Manfred hopeful for '27 but notes players' lack of 'engagement' on cap proposal",
-        "url": "https://www.espn.com/mlb/story/_/id/50660261/manfred-hopeful-2027-notes-gulf-players-cap",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T13:28:27Z",
-        "summary": "MLB commissioner Rob Manfred expressed hope that a full season would be played in 2027 but noted that there's not been much engagement from the union on the topic of the salary cap.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-7",
-        "headline": "Red Sox cut ties with Duran, ship OF to Padres for trio of prospects",
-        "url": "https://www.espn.com/mlb/story/_/id/50658424/sources-red-sox-trade-jarren-duran-padres",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T13:28:27Z",
-        "summary": "The Padres acquired Jarren Duran from the Red Sox, who got back prospects Ryan Lynch, Kannon Kemp and Alex Conover.",
-        "teams": [
-          "padres",
-          "red sox"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-8",
-        "headline": "Cashman reiterates Yankees' need for 3B, right-handed bat at catcher",
-        "url": "https://www.espn.com/mlb/story/_/id/50660329/gm-brian-cashman-says-yankees-looking-all-options-fill-needs",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-03T13:28:27Z",
-        "summary": "Yankees GM Brian Cashman reiterated Tuesday night that adding a third baseman and a right-handed-hitting catcher remain priorities.",
+        "published_at": "2026-12-04T05:00:00Z",
+        "summary": "Yanks add Greg Jones on minors contract, Hiroike is loving every moment as a Yankees hurler, Kay slams Caballero trade",
         "teams": [
           "athletics",
           "yankees"
@@ -665,12 +356,12 @@
         "priority": 2
       },
       {
-        "id": "mlb_com-1-3",
-        "headline": "FAQ on CBA negotiations between MLB and MLBPA",
-        "url": "https://www.mlb.com/news/why-is-there-a-lockout-in-mlb-2026-27",
+        "id": "mlb_com-1-6",
+        "headline": "10 moments that defined Lee Smith's career",
+        "url": "https://www.mlb.com/news/lee-smith-top-career-moments",
         "source": "MLB.com",
         "source_type": "rss",
-        "published_at": "2026-12-02T05:05:34Z",
+        "published_at": "2026-12-04T04:23:00Z",
         "summary": "",
         "teams": [],
         "players": [],
@@ -678,59 +369,135 @@
           "mlb"
         ],
         "priority": 1
+      },
+      {
+        "id": "yahoo_sports-3-2",
+        "headline": "2027 South Side Sox Prospect Vote: Round 18",
+        "url": "https://sports.yahoo.com/mlb/articles/2027-south-side-sox-prospect-023109455.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-04T02:31:09Z",
+        "summary": "Javier Mogoll\u00f3n was voted our No. 17 prospect; now, who is the 18th-best in the White Sox system?",
+        "teams": [
+          "athletics",
+          "white sox"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-3",
+        "headline": "Athletics 2026 Season In Review: Denzel Clarke",
+        "url": "https://sports.yahoo.com/mlb/articles/athletics-2026-season-review-denzel-014232745.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-04T01:42:32Z",
+        "summary": "An Athletic, Injury-Prone Outfielder",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-4",
+        "headline": "Carson Benge, A.J. Ewing each getting deferred money for 10 years \u2014 on Bobby Bonilla Day",
+        "url": "https://sports.yahoo.com/mlb/articles/carson-benge-j-ewing-getting-014038535.html",
+        "source": "NY Post Sports",
+        "source_type": "rss",
+        "published_at": "2026-12-04T01:40:38Z",
+        "summary": "Bobby Bonilla Day eventually could be be renamed Carsen Benge/A.J. Ewing Day by the New York Mets.",
+        "teams": [
+          "mets"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-5",
+        "headline": "Padres lockout splurge bolsters team",
+        "url": "https://sports.yahoo.com/mlb/articles/padres-lockout-splurge-bolsters-team-012500575.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-04T01:25:00Z",
+        "summary": "Starting rotation needs more work",
+        "teams": [
+          "padres"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-6",
+        "headline": "How would you grade Atlanta\u2019s pre-lockout offseason activity?",
+        "url": "https://sports.yahoo.com/mlb/articles/grade-atlanta-pre-lockout-offseason-230000727.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-03T23:00:00Z",
+        "summary": "Let us know what you think!",
+        "teams": [
+          "athletics",
+          "braves"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-7",
+        "headline": "Talking Nats, the looming lockout and what comes next with Grant Paulsen",
+        "url": "https://sports.yahoo.com/mlb/articles/talking-nats-looming-lockout-comes-223000093.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-03T22:30:00Z",
+        "summary": "I did a Q&A with dynamic local radio host Grant Paulsen about the Nats offseason and what\u2019s next with the lockout",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-8",
+        "headline": "Dodgers fans going wild for reliever\u2019s eclectic Spotify Wrapped",
+        "url": "https://sports.yahoo.com/mlb/articles/dodgers-fans-going-wild-reliever-222304209.html",
+        "source": "NY Post Sports",
+        "source_type": "rss",
+        "published_at": "2026-12-03T22:23:04Z",
+        "summary": "For those who use the app, Spotify Wrapped is officially available for users to review their year of music. Dodgers reliever Will Klein shared his top five songs from 2026...",
+        "teams": [
+          "dodgers"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
       },
       {
         "id": "mlb_com-1-5",
-        "headline": "More CBA updates and information",
-        "url": "https://www.mlb.com/level-the-playing-field",
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
         "source": "MLB.com",
         "source_type": "rss",
-        "published_at": "2026-12-02T05:05:26Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-2",
-        "headline": "Without agreement on new CBA, MLB commences lockout",
-        "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-02T05:01:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-4",
-        "headline": "A note about our website content",
-        "url": "https://www.mlb.com/news/a-note-about-our-website-content",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-02T05:01:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-1",
-        "headline": "A letter to baseball fans from Commissioner Rob Manfred",
-        "url": "https://www.mlb.com/news/commissioner-letter-to-fans-december-2026",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-02T00:00:12Z",
+        "published_at": "2026-12-02T05:30:00Z",
         "summary": "",
         "teams": [
           "athletics"
@@ -742,7 +509,7 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-7",
+        "id": "mlb_com-1-8",
         "headline": "Posey, Lester headline 14 newcomers to Hall of Fame ballot",
         "url": "https://www.mlb.com/news/2027-hall-of-fame-ballot-debuts",
         "source": "MLB.com",
@@ -757,7 +524,7 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-6",
+        "id": "mlb_com-1-7",
         "headline": "Everything you need to know about Baseball Hall of Fame voting",
         "url": "https://www.mlb.com/news/baseball-hall-of-fame-voting-guide-dates-ballot-rules",
         "source": "MLB.com",
@@ -774,12 +541,42 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-8",
-        "headline": "Remembering '27 HOF candidates as prospects",
-        "url": "https://www.mlb.com/news/2027-hall-of-fame-candidates-as-prospects",
+        "id": "mlb_com-1-3",
+        "headline": "1 memorable cult hero from every team",
+        "url": "https://www.mlb.com/news/cult-heroes-for-all-30-major-league-teams",
         "source": "MLB.com",
         "source_type": "rss",
-        "published_at": "2026-12-01T16:28:47Z",
+        "published_at": "2026-11-16T19:23:00Z",
+        "summary": "",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-2",
+        "headline": "Lester lands on HOF ballot with interesting choice for voters",
+        "url": "https://www.mlb.com/news/jon-lester-case-for-baseball-hall-of-fame",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-11-16T17:06:29Z",
+        "summary": "",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-1",
+        "headline": "Baker's illustrious r\u00e9sum\u00e9 boasts clear case for Cooperstown",
+        "url": "https://www.mlb.com/news/dusty-baker-case-to-be-voted-into-national-baseball-hall-of-fame",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-11-06T14:16:48Z",
         "summary": "",
         "teams": [
           "athletics"
@@ -825,58 +622,58 @@
       "UNVERIFIED: No probable matchup entries available."
     ],
     "transactions": [
-      "League tx: 2026-11-26: RHP Matt Sauer assigned to Sugar Land Space Cowboys.",
-      "League tx: 2026-11-26: RHP CJ Van Eyk assigned to Louisville Bats.",
-      "League tx: 2026-11-26: Algodoneros de Guasave activated C Carlos Garzon from the reserve list.",
-      "League tx: 2026-11-26: C Andy Yerzy assigned to Columbus Clippers.",
-      "League tx: 2026-11-26: Brisbane Bandits activated IF Eli Nilsson from the reserve list.",
-      "League tx: 2026-11-26: Naranjeros de Hermosillo activated RF Luis Gonz\u00e1lez from the reserve list.",
-      "League tx: 2026-11-26: Los Angeles Dodgers signed free agent RHP Benito Bull to a minor league contract.",
-      "League tx: 2026-11-26: Cincinnati Reds signed free agent RHP CJ Van Eyk to a minor league contract.",
-      "League tx: 2026-11-26: Jaguares de Nayarit activated RHP Obed Balderas from the reserve list.",
-      "League tx: 2026-11-26: Caneros de los Mochis placed LHP Alexander Armenta on the reserve list.",
-      "League tx: 2026-11-26: Algodoneros de Guasave placed RHP Tadeo Sanchez on the reserve list.",
-      "League tx: 2026-11-26: 1B Eric Wagaman assigned to Oklahoma City Comets.",
-      "League tx: 2026-11-26: C Nelson Quiroz assigned to El Paso Chihuahuas.",
-      "League tx: 2026-11-26: Charros de Jalisco placed C Jorge Hernandez on the reserve list.",
-      "League tx: 2026-11-26: LF Rhylan Thomas assigned to Buffalo Bisons.",
-      "League tx: 2026-11-26: Algodoneros de Guasave placed C Alberto Barriga on the reserve list.",
-      "League tx: 2026-11-26: RHP Gerardo Gutierrez assigned to Algodoneros de Guasave.",
-      "League tx: 2026-11-26: SS Liover Peguero assigned to Tacoma Rainiers.",
-      "League tx: 2026-11-26: LF Victor Bericoto assigned to Sacramento River Cats.",
-      "League tx: 2026-11-26: Pittsburgh Pirates signed free agent C Yohel Pozo to a minor league contract.",
-      "League tx: 2026-11-26: CF Michael Helman assigned to Gwinnett Stripers.",
-      "League tx: 2026-11-26: RHP Ryan Harvey assigned to St. Paul Saints.",
-      "League tx: 2026-11-26: Naranjeros de Hermosillo placed IF Elvin Carrillo on the reserve list.",
-      "League tx: 2026-11-26: Algodoneros de Guasave activated RHP Joel Rangel from the reserve list.",
-      "League tx: 2026-11-26: Jaguares de Nayarit placed RHP Edwin Zamudio on the reserve list.",
-      "League tx: 2026-11-26: C Carlos Mart\u00ednez assigned to Estrellas Orientales.",
-      "League tx: 2026-11-26: CF Kenedy Corona assigned to Sacramento River Cats.",
-      "League tx: 2026-11-26: RHP Ronald Bola\u00f1os assigned to Yaquis de Obregon.",
-      "League tx: 2026-11-26: RHP Connor Sadzeck assigned to Yaquis de Obregon.",
-      "League tx: 2026-11-26: SS Leo Balcazar assigned to Louisville Bats.",
-      "League tx: 2026-11-26: RHP Andrew Hoffmann assigned to Lehigh Valley IronPigs.",
-      "League tx: 2026-11-26: RHP Yeuris Jimenez assigned to Buffalo Bisons.",
-      "League tx: 2026-11-26: RHP Mois\u00e9s Chace assigned to Lehigh Valley IronPigs.",
-      "League tx: 2026-11-26: LHP Erik Rivera assigned to Sacramento River Cats.",
-      "League tx: 2026-11-26: RHP Luis Curvelo assigned to Rochester Red Wings.",
-      "League tx: 2026-11-26: Algodoneros de Guasave activated RHP Josue Gomez from the reserve list.",
-      "League tx: 2026-11-26: LHP Alejandro Carrillo assigned to Venados de Mazatlan.",
-      "League tx: 2026-11-26: SS Trey Sweeney assigned to Toledo Mud Hens.",
-      "League tx: 2026-11-26: Naranjeros de Hermosillo placed RHP Augusto Mendieta on the reserve list.",
-      "League tx: 2026-11-26: Yaquis de Obregon placed 3B Tomoya Inoue on the reserve list.",
-      "League tx: 2026-11-26: Venados de Mazatlan placed LHP Guillermo Arvizu on the reserve list.",
-      "League tx: 2026-11-26: RHP Tink Hence assigned to Oklahoma City Comets.",
-      "League tx: 2026-11-26: Washington Nationals signed free agent LHP A.J. Puk.",
-      "League tx: 2026-11-26: Caneros de los Mochis activated RHP Jesus Gamez from the reserve list.",
-      "League tx: 2026-11-26: Yaquis de Obregon placed LHP Jes\u00fas Broca on the reserve list.",
-      "League tx: 2026-11-26: C Hayden Senger assigned to Syracuse Mets.",
-      "League tx: 2026-11-26: 3B Brett Harris assigned to Lehigh Valley IronPigs.",
-      "League tx: 2026-11-26: Charros de Jalisco activated SS Mateo Gil from the reserve list.",
-      "League tx: 2026-11-26: C Yohel Pozo assigned to Indianapolis Indians.",
-      "League tx: 2026-11-26: Caneros de los Mochis activated RHP Victor Garcia from the reserve list."
+      "League tx: 2026-11-27: RHP Tyler Zuber assigned to Gwinnett Stripers.",
+      "League tx: 2026-11-27: 1B Willie Calhoun assigned to Naranjeros de Hermosillo.",
+      "League tx: 2026-11-27: Aguilas de Mexicali placed OF Kai Murphy on the reserve list.",
+      "League tx: 2026-11-27: Aguilas de Mexicali activated 2B Roberto Gonzalez from the reserve list.",
+      "League tx: 2026-11-27: Atlanta Braves signed free agent RHP Tyler Zuber to a minor league contract.",
+      "League tx: 2026-11-27: Yaquis de Obregon placed CF Jose Cardona on the reserve list.",
+      "League tx: 2026-11-27: Arizona Diamondbacks activated C Henry Davis.",
+      "League tx: 2026-11-27: LHP Carlos Teller assigned to Bravos de Margarita.",
+      "League tx: 2026-11-27: Jaguares de Nayarit placed RHP Jose Soria on the reserve list.",
+      "League tx: 2026-11-27: Texas Rangers signed free agent RHP Joe Jim\u00e9nez to a minor league contract.",
+      "League tx: 2026-11-27: Washington Nationals signed free agent LHP Carson Palmquist to a minor league contract.",
+      "League tx: 2026-11-27: Mayos de Navojoa activated RHP Gerardo Lopez from the reserve list.",
+      "League tx: 2026-11-27: Algodoneros de Guasave placed RHP Josue Gomez on the reserve list.",
+      "League tx: 2026-11-27: Naranjeros de Hermosillo activated CF Agustin Acosta from the reserve list.",
+      "League tx: 2026-11-27: Caneros de los Mochis activated C Mario Gomez from the reserve list.",
+      "League tx: 2026-11-27: RHP Roddery Mu\u00f1oz assigned to Aguilas Cibaenas.",
+      "League tx: 2026-11-27: Algodoneros de Guasave placed RHP Kevin Ribon on the reserve list.",
+      "League tx: 2026-11-27: Naranjeros de Hermosillo placed C Jorge Ramirez on the reserve list.",
+      "League tx: 2026-11-27: Caneros de los Mochis placed RHP Jesus Gamez on the reserve list.",
+      "League tx: 2026-11-27: Kansas City Royals activated 3B Alec Bohm.",
+      "League tx: 2026-11-27: LHP Carson Palmquist assigned to Rochester Red Wings.",
+      "League tx: 2026-11-27: Colorado Rockies signed free agent LHP David Peterson.",
+      "League tx: 2026-11-27: RHP Ryley Gilliam assigned to Jaguares de Nayarit.",
+      "League tx: 2026-11-27: RHP Coen Wynne changed number to 39.",
+      "League tx: 2026-11-27: Algodoneros de Guasave placed C Carlos Garzon on the reserve list.",
+      "League tx: 2026-11-27: Naranjeros de Hermosillo placed RHP Colten Brewer on the reserve list.",
+      "League tx: 2026-11-27: Algodoneros de Guasave activated RHP Kevin Ribon.",
+      "League tx: 2026-11-27: Detroit Tigers signed free agent RHP Luis Gil.",
+      "League tx: 2026-11-27: Caneros de los Mochis placed RHP Victor Garcia on the reserve list.",
+      "League tx: 2026-11-27: Algodoneros de Guasave activated C Alberto Barriga from the reserve list.",
+      "League tx: 2026-11-27: OF Steward Berroa assigned to Tacoma Rainiers.",
+      "League tx: 2026-11-27: San Diego Padres signed free agent LHP JoJo Romero.",
+      "League tx: 2026-11-27: LHP Sam Moll assigned to Iowa Cubs.",
+      "League tx: 2026-11-27: Kansas City Royals signed free agent 3B Alec Bohm.",
+      "League tx: 2026-11-27: Yaquis de Obregon placed OF Kouki Kajiwara on the reserve list.",
+      "League tx: 2026-11-27: Naranjeros de Hermosillo activated RHP Rolando Mora from the reserve list.",
+      "League tx: 2026-11-27: Detroit Tigers designated RHP Beau Brieske for assignment.",
+      "League tx: 2026-11-27: Seattle Mariners signed free agent OF Steward Berroa to a minor league contract.",
+      "League tx: 2026-11-27: Mayos de Navojoa placed OF Jose Cervantes on the reserve list.",
+      "League tx: 2026-11-27: RHP Joe Jim\u00e9nez assigned to Round Rock Express.",
+      "League tx: 2026-11-27: Yaquis de Obregon activated C Jorge Alfaro from the reserve list.",
+      "League tx: 2026-11-27: Algodoneros de Guasave activated RHP Adrian Gerardo from the reserve list.",
+      "League tx: 2026-11-27: Algodoneros de Guasave activated RHP Tadeo Sanchez from the reserve list.",
+      "League tx: 2026-11-27: San Diego Padres activated LHP JoJo Romero.",
+      "League tx: 2026-11-27: Sydney Blue Sox activated RHP Coen Wynne.",
+      "League tx: 2026-11-27: Mayos de Navojoa placed LHP Eduardo Mares on the reserve list.",
+      "League tx: 2026-11-27: RHP Gabriel Hughes changed number to 45.",
+      "League tx: 2026-11-27: Algodoneros de Guasave placed RHP Joel Rangel on the reserve list.",
+      "League tx: 2026-11-27: Colorado Rockies designated LHP Hayden Harris for assignment.",
+      "League tx: 2026-11-27: Toronto Blue Jays signed free agent RHP Kaima Taira."
     ],
-    "transactions_total": 590,
+    "transactions_total": 611,
     "debug": {
       "standings": [
         "rows=30"
@@ -885,7 +682,7 @@
         "games=0"
       ],
       "transactions": [
-        "transactions=590"
+        "transactions=611"
       ]
     }
   },
@@ -1022,7 +819,7 @@
         "unverified_sample": []
       },
       "league_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-03&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-04&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1035,19 +832,19 @@
         ]
       },
       "league_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-26&endDate=2026-12-03",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-11-27&endDate=2026-12-04",
         "status": "verified",
         "debug": [
-          "transactions=590"
+          "transactions=611"
         ],
-        "verified_count": 590,
+        "verified_count": 611,
         "unverified_count": 0,
         "verified_sample": [
-          "League tx: 2026-11-26: RHP Matt Sauer assigned to Sugar Land Space Cowboys.",
-          "League tx: 2026-11-26: RHP CJ Van Eyk assigned to Louisville Bats.",
-          "League tx: 2026-11-26: Algodoneros de Guasave activated C Carlos Garzon from the reserve list.",
-          "League tx: 2026-11-26: C Andy Yerzy assigned to Columbus Clippers.",
-          "League tx: 2026-11-26: Brisbane Bandits activated IF Eli Nilsson from the reserve list."
+          "League tx: 2026-11-27: RHP Tyler Zuber assigned to Gwinnett Stripers.",
+          "League tx: 2026-11-27: 1B Willie Calhoun assigned to Naranjeros de Hermosillo.",
+          "League tx: 2026-11-27: Aguilas de Mexicali placed OF Kai Murphy on the reserve list.",
+          "League tx: 2026-11-27: Aguilas de Mexicali activated 2B Roberto Gonzalez from the reserve list.",
+          "League tx: 2026-11-27: Atlanta Braves signed free agent RHP Tyler Zuber to a minor league contract."
         ],
         "unverified_sample": []
       },
@@ -1065,7 +862,7 @@
         "unverified_sample": []
       },
       "athletics_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-04&endDate=2026-12-06&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1078,7 +875,7 @@
         ]
       },
       "athletics_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-26&endDate=2026-12-03",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-11-27&endDate=2026-12-04",
         "status": "verified",
         "debug": [
           "transactions=7"
@@ -1108,7 +905,7 @@
         "unverified_sample": []
       },
       "rockies_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-04&endDate=2026-12-06&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1121,7 +918,7 @@
         ]
       },
       "rockies_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-26&endDate=2026-12-03",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-11-27&endDate=2026-12-04",
         "status": "verified",
         "debug": [
           "transactions=12"
@@ -1151,7 +948,7 @@
         "unverified_sample": []
       },
       "tigers_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-03&endDate=2026-12-05&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-04&endDate=2026-12-06&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1164,7 +961,7 @@
         ]
       },
       "tigers_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-26&endDate=2026-12-03",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-11-27&endDate=2026-12-04",
         "status": "verified",
         "debug": [
           "transactions=12"
@@ -1197,12 +994,12 @@
         "url": "https://www.mlb.com/athletics/feeds/news/rss.xml",
         "status": "verified",
         "debug": [
-          "items=10"
+          "items=7"
         ],
         "verified_count": 1,
         "unverified_count": 0,
         "verified_sample": [
-          "News items: 10"
+          "News items: 7"
         ],
         "unverified_sample": []
       },
@@ -1210,12 +1007,12 @@
         "url": "https://www.mlb.com/tigers/feeds/news/rss.xml",
         "status": "verified",
         "debug": [
-          "items=10"
+          "items=7"
         ],
         "verified_count": 1,
         "unverified_count": 0,
         "verified_sample": [
-          "News items: 10"
+          "News items: 7"
         ],
         "unverified_sample": []
       },
@@ -1223,12 +1020,12 @@
         "url": "https://www.mlb.com/rockies/feeds/news/rss.xml",
         "status": "verified",
         "debug": [
-          "items=10"
+          "items=7"
         ],
         "verified_count": 1,
         "unverified_count": 0,
         "verified_sample": [
-          "News items: 10"
+          "News items: 7"
         ],
         "unverified_sample": []
       },
@@ -1247,16 +1044,16 @@
       },
       "curated_news_espn": {
         "url": "https://www.espn.com/espn/rss/mlb/news",
-        "status": "verified",
+        "status": "unverified",
         "debug": [
-          "items=8"
+          "empty_response"
         ],
-        "verified_count": 1,
-        "unverified_count": 0,
-        "verified_sample": [
-          "News items: 8"
-        ],
-        "unverified_sample": []
+        "verified_count": 0,
+        "unverified_count": 1,
+        "verified_sample": [],
+        "unverified_sample": [
+          "UNVERIFIED: News feed response was empty."
+        ]
       },
       "curated_news_yahoo_sports": {
         "url": "https://sports.yahoo.com/mlb/rss.xml",
@@ -1283,7 +1080,7 @@
         "unverified_sample": []
       }
     },
-    "generated_utc": "2026-12-03T15:46:40Z"
+    "generated_utc": "2026-12-04T09:07:18Z"
   },
   "bd_bets": {
     "generated_at": "",
