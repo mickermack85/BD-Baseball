@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T04:01:09Z",
-  "slate_date": "2026-12-09",
+  "generated_at": "2026-12-10T20:43:52Z",
+  "slate_date": "2026-12-10",
   "slate_timezone": "America/Los_Angeles",
   "schema_version": "3.3",
   "sources": {
@@ -9,14 +9,14 @@
     "tigers_news": "https://www.mlb.com/tigers/feeds/news/rss.xml",
     "rockies_news": "https://www.mlb.com/rockies/feeds/news/rss.xml",
     "league_standings": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-09&hydrate=probablePitcher,team",
-    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-02&endDate=2026-12-09",
-    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-09&endDate=2026-12-11&hydrate=probablePitcher,team",
-    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-02&endDate=2026-12-09",
-    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-09&endDate=2026-12-11&hydrate=probablePitcher,team",
-    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-02&endDate=2026-12-09",
-    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-09&endDate=2026-12-11&hydrate=probablePitcher,team",
-    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-02&endDate=2026-12-09"
+    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-10&hydrate=probablePitcher,team",
+    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-03&endDate=2026-12-10",
+    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-10&endDate=2026-12-12&hydrate=probablePitcher,team",
+    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-03&endDate=2026-12-10",
+    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-10&endDate=2026-12-12&hydrate=probablePitcher,team",
+    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-03&endDate=2026-12-10",
+    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-10&endDate=2026-12-12&hydrate=probablePitcher,team",
+    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-03&endDate=2026-12-10"
   },
   "source_status": {
     "league_standings": "verified",
@@ -44,7 +44,15 @@
     "league_news": {
       "items": [
         {
-          "headline": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
+          "headline": "The youngest ranked hitting prospect in each farm system",
+          "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-10T15:15:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "Complete results of the 2026 Rule 5 Draft",
           "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
           "source": "MLB.com",
           "source_type": "rss",
@@ -52,19 +60,19 @@
           "summary": ""
         },
         {
-          "headline": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
-          "url": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
+          "headline": "Best debut season in each team's history",
+          "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-09T23:39:34Z",
+          "published_at": "2026-12-10T15:31:00Z",
           "summary": ""
         },
         {
-          "headline": "The youngest ranked hitting prospect in each farm system",
-          "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+          "headline": "Where will 2026's Top 10 Draft picks start next season? Experts weigh in",
+          "url": "https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-10T02:00:00Z",
+          "published_at": "2026-12-09T15:37:34Z",
           "summary": ""
         },
         {
@@ -76,19 +84,19 @@
           "summary": ""
         },
         {
+          "headline": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
+          "url": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-09T23:39:34Z",
+          "summary": ""
+        },
+        {
           "headline": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
           "url": "https://www.mlb.com/news/billy-rohr-red-sox-dies",
           "source": "MLB.com",
           "source_type": "rss",
           "published_at": "2026-12-10T01:19:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
-          "url": "https://www.mlb.com/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-10T00:09:37Z",
           "summary": ""
         },
         {
@@ -100,28 +108,20 @@
           "summary": ""
         },
         {
-          "headline": "A's take familiar face in P\u00e9rez in Minors phase of Rule 5 Draft",
-          "url": "https://www.mlb.com/news/athletics-select-carlos-perez-in-minor-league-rule-5-draft",
+          "headline": "The best baseball players born on Dec. 10",
+          "url": "https://www.mlb.com/news/baseball-birthdays-for-december-10",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-10T01:24:25Z",
+          "published_at": "2026-12-08T13:21:00Z",
           "summary": ""
         },
         {
-          "headline": "Japanese fireballer gets first look at hoped-for future home in Bronx",
-          "url": "https://www.mlb.com/news/kosei-hiroike-tours-yankee-stadium",
+          "headline": "Crawford's greatest feat of speed: A mind-boggling 6 steals in 1 game",
+          "url": "https://www.mlb.com/news/carl-crawford-steals-six-bases-in-one-game",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-08T18:03:00Z",
+          "published_at": "2026-12-09T13:51:59Z",
           "summary": ""
-        },
-        {
-          "headline": "From 25-game winner to naval hero",
-          "url": "https://www.mlb.com/news/bob-feller-enlists-in-navy-for-world-war-ii",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-09T05:00:00Z",
-          "summary": "Two days after Pearl Harbor, Bob Feller enlisted in the Navy"
         }
       ],
       "source_health": {
@@ -132,19 +132,19 @@
       "athletics": {
         "items": [
           {
+            "headline": "The Top 5 debut seasons in A's history",
+            "url": "https://www.mlb.com/athletics/news/athletics-best-debut-seasons",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-12-10T14:47:00Z",
+            "summary": ""
+          },
+          {
             "headline": "A's take familiar face in P\u00e9rez in Minors phase of Rule 5 Draft",
             "url": "https://www.mlb.com/athletics/news/athletics-select-carlos-perez-in-minor-league-rule-5-draft",
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-12-10T01:24:25Z",
-            "summary": ""
-          },
-          {
-            "headline": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
-            "url": "https://www.mlb.com/athletics/news/2026-rule-5-draft-minor-league-phase",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-09T20:58:00Z",
             "summary": ""
           },
           {
@@ -156,11 +156,11 @@
             "summary": ""
           },
           {
-            "headline": "The youngest ranked hitting prospect in each farm system",
-            "url": "https://www.mlb.com/athletics/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+            "headline": "Complete results of the 2026 Rule 5 Draft",
+            "url": "https://www.mlb.com/athletics/news/2026-rule-5-draft-minor-league-phase",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2026-12-10T02:00:00Z",
+            "published_at": "2026-12-09T20:58:00Z",
             "summary": ""
           },
           {
@@ -169,6 +169,14 @@
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2025-11-25T17:36:28Z",
+            "summary": ""
+          },
+          {
+            "headline": "The youngest ranked hitting prospect in each farm system",
+            "url": "https://www.mlb.com/athletics/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-12-10T15:15:00Z",
             "summary": ""
           },
           {
@@ -202,14 +210,6 @@
             "source_type": "rss",
             "published_at": "2026-11-08T03:46:00Z",
             "summary": ""
-          },
-          {
-            "headline": "10 biggest trades in Athletics history",
-            "url": "https://www.mlb.com/athletics/news/10-biggest-trades-in-oakland-a-s-history-c301037472",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2021-12-01T20:34:00Z",
-            "summary": ""
           }
         ],
         "source_health": {
@@ -219,19 +219,19 @@
       "tigers": {
         "items": [
           {
+            "headline": "Top 5 debut seasons in Tigers history",
+            "url": "https://www.mlb.com/tigers/news/tigers-best-debut-seasons",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-12-10T17:56:00Z",
+            "summary": ""
+          },
+          {
             "headline": "17 years later, Granderson trade is still paying off for Tigers",
             "url": "https://www.mlb.com/tigers/news/how-curtis-granderson-trade-tree-impacted-tigers",
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-12-09T00:19:40Z",
-            "summary": ""
-          },
-          {
-            "headline": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
-            "url": "https://www.mlb.com/tigers/news/2026-rule-5-draft-minor-league-phase",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-09T20:58:00Z",
             "summary": ""
           },
           {
@@ -243,11 +243,11 @@
             "summary": ""
           },
           {
-            "headline": "The youngest ranked hitting prospect in each farm system",
-            "url": "https://www.mlb.com/tigers/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+            "headline": "Complete results of the 2026 Rule 5 Draft",
+            "url": "https://www.mlb.com/tigers/news/2026-rule-5-draft-minor-league-phase",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2026-12-10T02:00:00Z",
+            "published_at": "2026-12-09T20:58:00Z",
             "summary": ""
           },
           {
@@ -256,6 +256,14 @@
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-02-03T15:17:52Z",
+            "summary": ""
+          },
+          {
+            "headline": "The youngest ranked hitting prospect in each farm system",
+            "url": "https://www.mlb.com/tigers/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-12-10T15:15:00Z",
             "summary": ""
           },
           {
@@ -289,14 +297,6 @@
             "source_type": "rss",
             "published_at": "2026-11-06T22:06:00Z",
             "summary": ""
-          },
-          {
-            "headline": "10 biggest trades in Tigers history",
-            "url": "https://www.mlb.com/tigers/news/10-biggest-trades-in-tigers-history-c301229734",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2019-03-28T16:59:00Z",
-            "summary": ""
           }
         ],
         "source_health": {
@@ -306,19 +306,19 @@
       "rockies": {
         "items": [
           {
+            "headline": "Rockin' from the start -- best debut seasons",
+            "url": "https://www.mlb.com/rockies/news/rockies-best-debut-seasons",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-12-10T16:36:00Z",
+            "summary": ""
+          },
+          {
             "headline": "Rockies take RHP Messinger, 3 others in Minors phase of Rule 5 Draft",
             "url": "https://www.mlb.com/rockies/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-12-09T23:39:34Z",
-            "summary": ""
-          },
-          {
-            "headline": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
-            "url": "https://www.mlb.com/rockies/news/2026-rule-5-draft-minor-league-phase",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-09T20:58:00Z",
             "summary": ""
           },
           {
@@ -330,11 +330,11 @@
             "summary": ""
           },
           {
-            "headline": "The youngest ranked hitting prospect in each farm system",
-            "url": "https://www.mlb.com/rockies/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+            "headline": "Complete results of the 2026 Rule 5 Draft",
+            "url": "https://www.mlb.com/rockies/news/2026-rule-5-draft-minor-league-phase",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2026-12-10T02:00:00Z",
+            "published_at": "2026-12-09T20:58:00Z",
             "summary": ""
           },
           {
@@ -343,6 +343,14 @@
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-02-03T16:22:09Z",
+            "summary": ""
+          },
+          {
+            "headline": "The youngest ranked hitting prospect in each farm system",
+            "url": "https://www.mlb.com/rockies/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-12-10T15:15:00Z",
             "summary": ""
           },
           {
@@ -376,14 +384,6 @@
             "source_type": "rss",
             "published_at": "2026-12-07T19:15:00Z",
             "summary": ""
-          },
-          {
-            "headline": "Best Rockies to wear each uniform number",
-            "url": "https://www.mlb.com/rockies/news/best-rockies-player-by-uniform-number",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-11-05T02:58:00Z",
-            "summary": ""
           }
         ],
         "source_health": {
@@ -394,14 +394,13 @@
     "news_items": [
       {
         "id": "yahoo_sports-3-1",
-        "headline": "Nolan McLean\u2019s one-of-a-kind MLB Debut Patch card pulled by ex-All-Star Byung-Hyun Kim: \u2018So sick\u2019",
-        "url": "https://sports.yahoo.com/collectibles/articles/nolan-mclean-one-kind-mlb-034005775.html",
-        "source": "NY Post Sports",
+        "headline": "Mets acquire five players in Rule 5 draft for minor leagues",
+        "url": "https://sports.yahoo.com/mlb/articles/mets-acquire-five-players-rule-201602036.html",
+        "source": "SB Nation",
         "source_type": "rss",
-        "published_at": "2026-12-10T03:40:05Z",
-        "summary": "A former MLB All-Star was lucky enough to pull one of the most coveted Mets trading cards of the year.",
+        "published_at": "2026-12-10T20:16:02Z",
+        "summary": "They also sent three players elsewhere.",
         "teams": [
-          "athletics",
           "mets"
         ],
         "players": [],
@@ -412,14 +411,15 @@
       },
       {
         "id": "yahoo_sports-3-2",
-        "headline": "Brewers Select 5, Lose 2 in MiLB Rule Draft",
-        "url": "https://sports.yahoo.com/mlb/articles/brewers-select-5-lose-2-031848357.html",
+        "headline": "Which unheralded Dodgers pitchers will find time in 2027?",
+        "url": "https://sports.yahoo.com/mlb/articles/unheralded-dodgers-pitchers-time-2027-200700539.html",
         "source": "SB Nation",
         "source_type": "rss",
-        "published_at": "2026-12-10T03:18:48Z",
-        "summary": "The Brewers made five additions in the Rule 5 Draft, including three pitchers.",
+        "published_at": "2026-12-10T20:07:00Z",
+        "summary": "A quick perusal of the Dodgers\u2019 40-man roster shows 23 pitchers at the moment, but since 2021 the team has used 39, 31, 39, 40, 40, and 33 different pitchers over the course of a season. In other words, there will be several Dodgers pitchers in 2027 who aren\u2019t currently rostered. Last year the Dodgers [\u2026]",
         "teams": [
-          "brewers"
+          "athletics",
+          "dodgers"
         ],
         "players": [],
         "topics": [
@@ -429,12 +429,82 @@
       },
       {
         "id": "yahoo_sports-3-3",
-        "headline": "Purple Row After Dark: Wednesday, December 9, 2026, discussion thread",
-        "url": "https://sports.yahoo.com/mlb/articles/purple-row-dark-wednesday-december-030000537.html",
+        "headline": "Top 50 St. Louis Cardinals of All Time: #48 Paul Goldschmidt",
+        "url": "https://sports.yahoo.com/mlb/articles/top-50-st-louis-cardinals-194431098.html",
         "source": "SB Nation",
         "source_type": "rss",
-        "published_at": "2026-12-10T03:00:00Z",
-        "summary": "A space for discussing the day\u2019s news \u2014 Rockies-centric or otherwise.",
+        "published_at": "2026-12-10T19:44:31Z",
+        "summary": "You know you\u2019re dealing with a legendary baseball organization when you look at the top 50 players of all time and #48 includes a league MVP. That\u2019s the reality of counting down the greats for the St. Louis Cardinals as Paul Goldschmidt had an impactful 6 seasons with the team. It was December 5, 2018, [\u2026]",
+        "teams": [
+          "athletics",
+          "cardinals"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-4",
+        "headline": "Padres set on addressing one key area of roster after lockout",
+        "url": "https://sports.yahoo.com/mlb/articles/padres-set-addressing-one-key-193826822.html",
+        "source": "NY Post Sports",
+        "source_type": "rss",
+        "published_at": "2026-12-10T19:38:26Z",
+        "summary": "The Padres were one of the most active teams ahead of the lockout. San Diego certainly had the most memorable single day in free agency, signing Seiya Suzuki, Bryan Abreu,...",
+        "teams": [
+          "padres"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-5",
+        "headline": "Why MLB players said no to a shorter season amid lockout battle",
+        "url": "https://sports.yahoo.com/mlb/articles/why-mlb-players-said-no-193342767.html",
+        "source": "USA TODAY Sports",
+        "source_type": "rss",
+        "published_at": "2026-12-10T19:33:42Z",
+        "summary": "MLB suggested a shorter season \u2013 with a salary cap. That&#39;s a non-starter for players.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-6",
+        "headline": "Three players the Washington Nationals should consider signing next year if there is a salary floor",
+        "url": "https://sports.yahoo.com/mlb/articles/three-players-washington-nationals-consider-191500052.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-10T19:15:00Z",
+        "summary": "With a salary floor being a hot topic, I wanted to look at what Paul Toboni and the Nats could do if they have to spend",
+        "teams": [
+          "athletics",
+          "nationals"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-7",
+        "headline": "Ranking the Rockies, 2026: No. 2, Hunter Goodman",
+        "url": "https://sports.yahoo.com/mlb/articles/ranking-rockies-2026-no-2-190000789.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-10T19:00:00Z",
+        "summary": "The Rockies catcher hit a career-high 41 homers",
         "teams": [
           "rockies"
         ],
@@ -445,16 +515,18 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-4",
-        "headline": "Astros Make Two Selections In Minor League Rule 5 Draft",
-        "url": "https://sports.yahoo.com/mlb/articles/astros-two-selections-minor-league-025637430.html",
+        "id": "yahoo_sports-3-8",
+        "headline": "Survey says\u2026 D-backs nation speaks",
+        "url": "https://sports.yahoo.com/mlb/articles/survey-says-d-backs-nation-190000638.html",
         "source": "SB Nation",
         "source_type": "rss",
-        "published_at": "2026-12-10T02:56:37Z",
-        "summary": "The Astros added a few prospects today through the minor league Rule 5 draft.",
+        "published_at": "2026-12-10T19:00:00Z",
+        "summary": "Fascinating thread on X yesterday. Thomas Nestico ran a survey to check in on fan sentiment on a variety of player-related topics. Who\u2019s your favorite? Most hated? Over- and under-rated? Breakout candidate? There were six thousand responses received, though all fanbases were definitely not equally represented. The Mets and Yankees combined for more than a [\u2026]",
         "teams": [
-          "astros",
-          "athletics"
+          "athletics",
+          "diamondbacks",
+          "mets",
+          "yankees"
         ],
         "players": [],
         "topics": [
@@ -464,26 +536,11 @@
       },
       {
         "id": "mlb_com-1-3",
-        "headline": "The youngest ranked hitting prospect in each farm system",
-        "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+        "headline": "Best debut season in each team's history",
+        "url": "https://www.mlb.com/news/best-debut-season-in-each-mlb-team-s-history",
         "source": "MLB.com",
         "source_type": "rss",
-        "published_at": "2026-12-10T02:00:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-8",
-        "headline": "A's take familiar face in P\u00e9rez in Minors phase of Rule 5 Draft",
-        "url": "https://www.mlb.com/news/athletics-select-carlos-perez-in-minor-league-rule-5-draft",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-10T01:24:25Z",
+        "published_at": "2026-12-10T15:31:00Z",
         "summary": "",
         "teams": [
           "athletics"
@@ -495,7 +552,22 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-5",
+        "id": "mlb_com-1-1",
+        "headline": "The youngest ranked hitting prospect in each farm system",
+        "url": "https://www.mlb.com/news/youngest-ranked-hitting-prospect-on-each-team-2026",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-10T15:15:00Z",
+        "summary": "",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-7",
         "headline": "Red Sox pitcher who nearly no-hit Yankees in MLB debut dies at 81",
         "url": "https://www.mlb.com/news/billy-rohr-red-sox-dies",
         "source": "MLB.com",
@@ -513,95 +585,7 @@
         "priority": 1
       },
       {
-        "id": "yahoo_sports-3-5",
-        "headline": "Athletics 2026 Season In Review: Seth Johnson",
-        "url": "https://sports.yahoo.com/mlb/articles/athletics-2026-season-review-seth-002406652.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-10T00:24:06Z",
-        "summary": "Hard-Throwing Reliever Searching for MLB Success",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-6",
-        "headline": "Hot! Minor League! Rule 5! Action!",
-        "url": "https://sports.yahoo.com/mlb/articles/hot-minor-league-rule-5-001943784.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-10T00:19:43Z",
-        "summary": "Today was the 2026 Rule 5 draft. In a typical year, the draft is only of interest to the nerdiest fans. Not that many players are taken, and most don\u2019t end up sticking with the team that selected them through camp and are returned to their original team before opening day. Very few impact players [\u2026]",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
         "id": "mlb_com-1-6",
-        "headline": "Guardians trade for Minor Leaguer Knorr, select 3 in Minors phase of Rule 5 Draft",
-        "url": "https://www.mlb.com/news/guardians-trade-for-michael-knorr-from-astros-select-3-in-minor-league-rule-5-draft",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-10T00:09:37Z",
-        "summary": "",
-        "teams": [
-          "athletics",
-          "guardians"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "yahoo_sports-3-7",
-        "headline": "Who Yankees, Mets gained and lost in the minor league rule 5 draft that\u2019s in rare spotlight",
-        "url": "https://sports.yahoo.com/mlb/articles/yankees-mets-gained-lost-minor-000019520.html",
-        "source": "NY Post Sports",
-        "source_type": "rss",
-        "published_at": "2026-12-10T00:00:19Z",
-        "summary": "For those craving baseball action and transactions, Wednesday brought an oasis to the desert.",
-        "teams": [
-          "athletics",
-          "mets",
-          "yankees"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-8",
-        "headline": "2026 Diamondbacks Player Reviews #50: Andrew Hoffmann",
-        "url": "https://sports.yahoo.com/mlb/articles/2026-diamondbacks-player-reviews-50-000000915.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-10T00:00:00Z",
-        "summary": "Not the revolution one might have expected.",
-        "teams": [
-          "diamondbacks"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "mlb_com-1-2",
         "headline": "Rockies take RHP Messinger from Yankees, 3 others in Minors phase of Rule 5 Draft",
         "url": "https://www.mlb.com/news/rockies-select-zach-messinger-in-minor-league-rule-5-draft",
         "source": "MLB.com",
@@ -620,16 +604,14 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-1",
-        "headline": "Breaking down the results from the Minor League phase of the Rule 5 Draft",
+        "id": "mlb_com-1-2",
+        "headline": "Complete results of the 2026 Rule 5 Draft",
         "url": "https://www.mlb.com/news/2026-rule-5-draft-minor-league-phase",
         "source": "MLB.com",
         "source_type": "rss",
         "published_at": "2026-12-09T20:58:00Z",
         "summary": "",
-        "teams": [
-          "athletics"
-        ],
+        "teams": [],
         "players": [],
         "topics": [
           "mlb"
@@ -637,7 +619,7 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-7",
+        "id": "mlb_com-1-8",
         "headline": "Jack Quinlan, Cubs broadcaster in '50s and '60s, named Frick Award winner",
         "url": "https://www.mlb.com/news/jack-quinlan-named-2027-ford-c-frick-award-winner",
         "source": "MLB.com",
@@ -656,6 +638,23 @@
       },
       {
         "id": "mlb_com-1-4",
+        "headline": "Where will 2026's Top 10 Draft picks start next season? Experts weigh in",
+        "url": "https://www.mlb.com/news/potential-opening-day-assignments-2026-draft-picks",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-09T15:37:34Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-5",
         "headline": "MLB, MLBPA scheduled to meet on Thursday",
         "url": "https://www.mlb.com/news/mlb-mlbpa-meeting",
         "source": "MLB.com",
@@ -704,46 +703,6 @@
       "UNVERIFIED: No probable matchup entries available."
     ],
     "transactions": [
-      "League tx: 2026-12-02: Naranjeros de Hermosillo activated RF Luis Gonz\u00e1lez from the reserve list.",
-      "League tx: 2026-12-02: C Yohel Pozo assigned to Aguilas del Zulia.",
-      "League tx: 2026-12-02: RHP Alejandro Hernandez assigned to Caneros de los Mochis.",
-      "League tx: 2026-12-02: Yaquis de Obregon placed RHP Ronald Bola\u00f1os on the reserve list.",
-      "League tx: 2026-12-02: LF Jackson Chourio assigned to Aguilas del Zulia.",
-      "League tx: 2026-12-02: Charros de Jalisco placed RHP Oscar Valenzuela on the reserve list.",
-      "League tx: 2026-12-02: Mayos de Navojoa placed LHP Eduardo Mares on the reserve list.",
-      "League tx: 2026-12-02: Algodoneros de Guasave placed RHP Kevin Ribon on the reserve list.",
-      "League tx: 2026-12-02: Charros de Jalisco activated C Jorge Hernandez from the reserve list.",
-      "League tx: 2026-12-02: Charros de Jalisco placed C Jesus Cordova on the reserve list.",
-      "League tx: 2026-12-02: RHP Jose Guedez assigned to Leones del Caracas.",
-      "League tx: 2026-12-02: C Josue Brice\u00f1o assigned to Leones del Caracas.",
-      "League tx: 2026-12-02: Algodoneros de Guasave placed RHP Joel Rangel on the reserve list.",
-      "League tx: 2026-12-02: RHP Warwick Saupold assigned to Brisbane Bandits.",
-      "League tx: 2026-12-02: Mayos de Navojoa activated RHP Jonathan Cortes from the reserve list.",
-      "League tx: 2026-12-02: 1B Sandber Pimentel assigned to Venados de Mazatlan.",
-      "League tx: 2026-12-02: RHP Jojanse Torres assigned to Tigres de Aragua.",
-      "League tx: 2026-12-02: RHP Carlos Suniaga assigned to Aguilas del Zulia.",
-      "League tx: 2026-12-02: RHP Durbin Feltman assigned to Yaquis de Obregon.",
-      "League tx: 2026-12-02: RHP Jack Cushing assigned to Algodoneros de Guasave.",
-      "League tx: 2026-12-02: Naranjeros de Hermosillo placed RHP Orlando Gonzalez on the reserve list.",
-      "League tx: 2026-12-02: Naranjeros de Hermosillo placed SS Milan Tolentino on the reserve list.",
-      "League tx: 2026-12-02: Tomateros de Culiacan placed RHP Axel Sauceda on the reserve list.",
-      "League tx: 2026-12-02: RHP Rafael Nava assigned to Tomateros de Culiacan.",
-      "League tx: 2026-12-02: RHP Albert Su\u00e1rez assigned to Leones del Caracas.",
-      "League tx: 2026-12-02: RHP Jose Albertos assigned to Naranjeros de Hermosillo.",
-      "League tx: 2026-12-02: Tomateros de Culiacan activated 3B Ramiro Pena from the reserve list.",
-      "League tx: 2026-12-02: Algodoneros de Guasave activated C Carlos Garzon from the reserve list.",
-      "League tx: 2026-12-02: RHP Raffi Vizca\u00edno assigned to Navegantes del Magallanes.",
-      "League tx: 2026-12-02: 2B Gleyber Torres assigned to Leones del Caracas.",
-      "League tx: 2026-12-02: Arizona Diamondbacks signed free agent LHP Heilin Flores to a minor league contract.",
-      "League tx: 2026-12-02: Toronto Blue Jays signed free agent RHP Jackson Miller to a minor league contract.",
-      "League tx: 2026-12-02: Algodoneros de Guasave placed RHP Tadeo Sanchez on the reserve list.",
-      "League tx: 2026-12-02: Tomateros de Culiacan placed RHP Norge Ruiz on the reserve list.",
-      "League tx: 2026-12-02: 3B Jose Rojas assigned to Charros de Jalisco.",
-      "League tx: 2026-12-02: Charros de Jalisco placed LHP Omar Sainz on the reserve list.",
-      "League tx: 2026-12-02: RHP Manuel Castro assigned to Algodoneros de Guasave.",
-      "League tx: 2026-12-02: Charros de Jalisco activated RHP Axel Munoz from the reserve list.",
-      "League tx: 2026-12-02: Baltimore Orioles signed free agent LHP Angel Perdomo to a minor league contract.",
-      "League tx: 2026-12-02: LHP Angel Perdomo assigned to Norfolk Tides.",
       "League tx: 2026-12-03: RHP Franklyn Kilome assigned to Navegantes del Magallanes.",
       "League tx: 2026-12-03: RHP Gabriel Ynoa assigned to Navegantes del Magallanes.",
       "League tx: 2026-12-03: Aguilas de Mexicali placed 2B Roberto Gonzalez on the reserve list.",
@@ -753,9 +712,49 @@
       "League tx: 2026-12-03: Tomateros de Culiacan placed RHP Pedro Reyes on the reserve list.",
       "League tx: 2026-12-03: Tomateros de Culiacan activated RHP Axel Sauceda from the reserve list.",
       "League tx: 2026-12-03: Venados de Mazatlan activated 1B Carlos Tirado from the reserve list.",
-      "League tx: 2026-12-03: Venados de Mazatlan placed RHP Jos\u00e9 Urquidy on the reserve list."
+      "League tx: 2026-12-03: Venados de Mazatlan placed RHP Jos\u00e9 Urquidy on the reserve list.",
+      "League tx: 2026-12-03: Algodoneros de Guasave placed CF Victor Labrada on the reserve list.",
+      "League tx: 2026-12-03: Venados de Mazatlan placed RHP Hendrick Briones on the reserve list.",
+      "League tx: 2026-12-03: Boston Red Sox signed free agent RHP Jose Atencio to a minor league contract.",
+      "League tx: 2026-12-03: RHP Jose Atencio assigned to Worcester Red Sox.",
+      "League tx: 2026-12-03: Venados de Mazatlan placed RHP Edgar Rodriguez on the reserve list.",
+      "League tx: 2026-12-03: Venados de Mazatlan placed LHP Alejandro Carrillo on the reserve list.",
+      "League tx: 2026-12-03: Venados de Mazatlan activated LHP Guillermo Arvizu from the reserve list.",
+      "League tx: 2026-12-03: Venados de Mazatlan activated RHP Jesus Corralez from the reserve list.",
+      "League tx: 2026-12-03: Venados de Mazatlan activated IF Ivan Lozano from the reserve list.",
+      "League tx: 2026-12-03: Charros de Jalisco placed RHP Irving Vazquez on the reserve list.",
+      "League tx: 2026-12-03: Charros de Jalisco activated LHP Omar Sainz from the reserve list.",
+      "League tx: 2026-12-03: Caneros de los Mochis placed RHP Jesus Gamez on the reserve list.",
+      "League tx: 2026-12-03: Caneros de los Mochis activated RHP Victor Garcia from the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo placed RHP Jose Albertos on the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo placed CF Agustin Acosta on the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo placed RHP Enrique Castillo on the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo activated RHP Orlando Gonzalez from the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo activated SS Milan Tolentino from the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo activated RHP Rolando Mora from the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo placed RF Francisco Lugo on the reserve list.",
+      "League tx: 2026-12-03: Naranjeros de Hermosillo activated CF Agustin Acosta.",
+      "League tx: 2026-12-03: Boston Red Sox signed free agent RHP Nash Walters to a minor league contract.",
+      "League tx: 2026-12-03: RHP Nash Walters assigned to Worcester Red Sox.",
+      "League tx: 2026-12-03: Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
+      "League tx: 2026-12-03: SS Orlando Arcia assigned to Louisville Bats.",
+      "League tx: 2026-12-04: LHP Andrew P\u00e9rez assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: RHP Michael Arias assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: RHP Robinson Mart\u00ednez assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: RHP Jonathan Aro assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: RHP Ronaldo Alesandro assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: RHP H\u00e9ctor Neris assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: RHP Hansel Marcelino assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: RHP Phillips Valdez assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: C Francisco Mej\u00eda assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: C Chris Suero assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: 1B Webster Rivas assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: 2B Robinson Can\u00f3 assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: SS Pascanel Ferreras assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: 2B Erik Gonz\u00e1lez assigned to LIDOM All-Stars.",
+      "League tx: 2026-12-04: Philadelphia Phillies signed free agent RHP Moises Esparragoza to a minor league contract."
     ],
-    "transactions_total": 512,
+    "transactions_total": 493,
     "debug": {
       "standings": [
         "rows=30"
@@ -764,7 +763,7 @@
         "games=0"
       ],
       "transactions": [
-        "transactions=513"
+        "transactions=494"
       ]
     }
   },
@@ -901,7 +900,7 @@
         "unverified_sample": []
       },
       "league_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-09&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-10&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -914,19 +913,19 @@
         ]
       },
       "league_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-02&endDate=2026-12-09",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-03&endDate=2026-12-10",
         "status": "verified",
         "debug": [
-          "transactions=513"
+          "transactions=494"
         ],
-        "verified_count": 512,
+        "verified_count": 493,
         "unverified_count": 0,
         "verified_sample": [
-          "League tx: 2026-12-02: Naranjeros de Hermosillo activated RF Luis Gonz\u00e1lez from the reserve list.",
-          "League tx: 2026-12-02: C Yohel Pozo assigned to Aguilas del Zulia.",
-          "League tx: 2026-12-02: RHP Alejandro Hernandez assigned to Caneros de los Mochis.",
-          "League tx: 2026-12-02: Yaquis de Obregon placed RHP Ronald Bola\u00f1os on the reserve list.",
-          "League tx: 2026-12-02: LF Jackson Chourio assigned to Aguilas del Zulia."
+          "League tx: 2026-12-03: RHP Franklyn Kilome assigned to Navegantes del Magallanes.",
+          "League tx: 2026-12-03: RHP Gabriel Ynoa assigned to Navegantes del Magallanes.",
+          "League tx: 2026-12-03: Aguilas de Mexicali placed 2B Roberto Gonzalez on the reserve list.",
+          "League tx: 2026-12-03: Aguilas de Mexicali placed LHP Angel Lopez on the reserve list.",
+          "League tx: 2026-12-03: Aguilas de Mexicali activated 3B Phillip Evans from the reserve list."
         ],
         "unverified_sample": []
       },
@@ -944,7 +943,7 @@
         "unverified_sample": []
       },
       "athletics_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-09&endDate=2026-12-11&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-10&endDate=2026-12-12&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -957,7 +956,7 @@
         ]
       },
       "athletics_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-02&endDate=2026-12-09",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-03&endDate=2026-12-10",
         "status": "verified",
         "debug": [
           "transactions=4"
@@ -986,7 +985,7 @@
         "unverified_sample": []
       },
       "rockies_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-09&endDate=2026-12-11&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-10&endDate=2026-12-12&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -999,7 +998,7 @@
         ]
       },
       "rockies_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-02&endDate=2026-12-09",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-03&endDate=2026-12-10",
         "status": "verified",
         "debug": [
           "transactions=5"
@@ -1029,7 +1028,7 @@
         "unverified_sample": []
       },
       "tigers_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-09&endDate=2026-12-11&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-10&endDate=2026-12-12&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1042,7 +1041,7 @@
         ]
       },
       "tigers_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-02&endDate=2026-12-09",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-03&endDate=2026-12-10",
         "status": "verified",
         "debug": [
           "transactions=7"
@@ -1161,7 +1160,7 @@
         "unverified_sample": []
       }
     },
-    "generated_utc": "2026-12-10T04:01:09Z"
+    "generated_utc": "2026-12-10T20:43:52Z"
   },
   "bd_bets": {
     "generated_at": "",
