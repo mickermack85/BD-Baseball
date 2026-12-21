@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T01:57:17Z",
-  "slate_date": "2026-12-20",
+  "generated_at": "2026-12-21T10:21:44Z",
+  "slate_date": "2026-12-21",
   "slate_timezone": "America/Los_Angeles",
   "schema_version": "3.3",
   "sources": {
@@ -9,14 +9,14 @@
     "tigers_news": "https://www.mlb.com/tigers/feeds/news/rss.xml",
     "rockies_news": "https://www.mlb.com/rockies/feeds/news/rss.xml",
     "league_standings": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-20&hydrate=probablePitcher,team",
-    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-13&endDate=2026-12-20",
-    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-20&endDate=2026-12-22&hydrate=probablePitcher,team",
-    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-13&endDate=2026-12-20",
-    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-20&endDate=2026-12-22&hydrate=probablePitcher,team",
-    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-13&endDate=2026-12-20",
-    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-20&endDate=2026-12-22&hydrate=probablePitcher,team",
-    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-13&endDate=2026-12-20"
+    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-21&hydrate=probablePitcher,team",
+    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-14&endDate=2026-12-21",
+    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-21&endDate=2026-12-23&hydrate=probablePitcher,team",
+    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-14&endDate=2026-12-21",
+    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-21&endDate=2026-12-23&hydrate=probablePitcher,team",
+    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-14&endDate=2026-12-21",
+    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-21&endDate=2026-12-23&hydrate=probablePitcher,team",
+    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-14&endDate=2026-12-21"
   },
   "source_status": {
     "league_standings": "verified",
@@ -44,11 +44,11 @@
     "league_news": {
       "items": [
         {
-          "headline": "The Top 10 records that define baseball",
-          "url": "https://www.mlb.com/news/top-records-that-define-baseball",
+          "headline": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
+          "url": "https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-20T04:15:00Z",
+          "published_at": "2026-12-21T02:46:25Z",
           "summary": ""
         },
         {
@@ -57,6 +57,54 @@
           "source": "MLB.com",
           "source_type": "rss",
           "published_at": "2026-12-20T23:55:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "The best second baseman in every team's history",
+          "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-21T02:45:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "Former players open up about mental health in MLB Network special",
+          "url": "https://www.mlb.com/news/mlb-network-in-the-open-mental-health-special",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-21T02:49:20Z",
+          "summary": ""
+        },
+        {
+          "headline": "250 for 250: Top 10 rivalries",
+          "url": "https://www.mlb.com/news/top-rivalries-in-baseball-history",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-21T02:45:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "Walter Johnson's greatest game brought Washington its first title",
+          "url": "https://www.mlb.com/news/walter-johnson-on-the-best-game-of-his-career",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-21T02:42:35Z",
+          "summary": ""
+        },
+        {
+          "headline": "The best baseball players born on Dec. 21",
+          "url": "https://www.mlb.com/news/baseball-birthdays-for-december-21",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-21T05:00:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "250 for 250: Top 10 records that define baseball",
+          "url": "https://www.mlb.com/news/top-records-that-define-baseball",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-20T04:15:00Z",
           "summary": ""
         },
         {
@@ -73,54 +121,6 @@
           "source": "MLB.com",
           "source_type": "rss",
           "published_at": "2026-12-20T04:16:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "The best Minor League promos of 2026 -- one from every organization",
-          "url": "https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-20T00:45:17Z",
-          "summary": ""
-        },
-        {
-          "headline": "The best moments of Hall candidate Wright's career",
-          "url": "https://www.mlb.com/news/david-wright-top-moments",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-20T04:17:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "The best baseball players born on Dec. 20",
-          "url": "https://www.mlb.com/news/baseball-birthdays-for-december-20",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-20T05:05:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "When Griffey hit the warehouse and stole the Derby show",
-          "url": "https://www.mlb.com/news/ken-griffey-jr-1993-home-run-derby-warehouse",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-19T16:44:01Z",
-          "summary": ""
-        },
-        {
-          "headline": "This trade for a Double-A righty changed the Braves' organization forever",
-          "url": "https://www.mlb.com/news/john-smoltz-trade-to-braves-from-tigers",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-20T03:56:41Z",
-          "summary": ""
-        },
-        {
-          "headline": "When the great Ted Williams managed Rangers in their inaugural season",
-          "url": "https://www.mlb.com/news/ted-williams-washington-senators-texas-rangers-manager",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-19T22:22:32Z",
           "summary": ""
         }
       ],
@@ -394,6 +394,140 @@
     "news_items": [
       {
         "id": "yahoo_sports-3-1",
+        "headline": "Top Dodgers executive emerges as finalist for Angels\u2019 GM job opening",
+        "url": "https://sports.yahoo.com/mlb/articles/top-dodgers-executive-emerges-finalist-051914879.html",
+        "source": "NY Post Sports",
+        "source_type": "rss",
+        "published_at": "2026-12-21T05:19:14Z",
+        "summary": "The Angels&#39; search for a new GM has included an assistant GM from their cross-town rivals",
+        "teams": [
+          "angels",
+          "athletics",
+          "dodgers"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "mlb_com-1-7",
+        "headline": "The best baseball players born on Dec. 21",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-21",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-21T05:00:00Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "yahoo_sports-3-2",
+        "headline": "Yankees news: How the AL East struck quickly",
+        "url": "https://sports.yahoo.com/mlb/articles/yankees-news-al-east-struck-050000672.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-21T05:00:00Z",
+        "summary": "State of the division at Christmastime; Congress still waiting for MLB response; GTA VI is a baseball game!",
+        "teams": [
+          "athletics",
+          "yankees"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "mlb_com-1-4",
+        "headline": "Former players open up about mental health in MLB Network special",
+        "url": "https://www.mlb.com/news/mlb-network-in-the-open-mental-health-special",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-21T02:49:20Z",
+        "summary": "",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-1",
+        "headline": "Ranking the top playoff heroes on the 2027 Hall of Fame ballot",
+        "url": "https://www.mlb.com/news/top-playoff-performers-on-2027-mlb-hall-of-fame-ballot",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-21T02:46:25Z",
+        "summary": "",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-3",
+        "headline": "The best second baseman in every team's history",
+        "url": "https://www.mlb.com/news/best-all-time-second-baseman-for-every-mlb-team",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-21T02:45:00Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-5",
+        "headline": "250 for 250: Top 10 rivalries",
+        "url": "https://www.mlb.com/news/top-rivalries-in-baseball-history",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-21T02:45:00Z",
+        "summary": "",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-6",
+        "headline": "Walter Johnson's greatest game brought Washington its first title",
+        "url": "https://www.mlb.com/news/walter-johnson-on-the-best-game-of-his-career",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-21T02:42:35Z",
+        "summary": "",
+        "teams": [
+          "athletics",
+          "nationals"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "yahoo_sports-3-3",
         "headline": "2026 Diamondbacks Player Reviews #39: Kohl Drake",
         "url": "https://sports.yahoo.com/mlb/articles/2026-diamondbacks-player-reviews-39-010000068.html",
         "source": "SB Nation",
@@ -425,7 +559,7 @@
         "priority": 1
       },
       {
-        "id": "yahoo_sports-3-2",
+        "id": "yahoo_sports-3-4",
         "headline": "Lockout Boil: Lockout Latest, Cap Battle, International Signings, Prospect News, More",
         "url": "https://sports.yahoo.com/mlb/articles/lockout-boil-lockout-latest-cap-230000820.html",
         "source": "SB Nation",
@@ -443,7 +577,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-3",
+        "id": "yahoo_sports-3-5",
         "headline": "Could you best the \u201cTimothee Chalamet\u201d at-bat?",
         "url": "https://sports.yahoo.com/mlb/articles/could-best-timothee-chalamet-bat-230000878.html",
         "source": "SB Nation",
@@ -458,7 +592,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-4",
+        "id": "yahoo_sports-3-6",
         "headline": "Two candidates emerge in Angels\u2019 search for new front-office leader",
         "url": "https://sports.yahoo.com/mlb/articles/two-candidates-emerge-angels-search-221050909.html",
         "source": "NY Post Sports",
@@ -476,7 +610,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-5",
+        "id": "yahoo_sports-3-7",
         "headline": "Athletics 2026 Season In Review: Donovan Walton",
         "url": "https://sports.yahoo.com/mlb/articles/athletics-2026-season-review-donovan-215535320.html",
         "source": "SB Nation",
@@ -494,7 +628,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-6",
+        "id": "yahoo_sports-3-8",
         "headline": "Astros Prospect Jason Schiavone Draws All-Star Comp After 30-30 Season",
         "url": "https://sports.yahoo.com/mlb/articles/astros-prospect-jason-schiavone-draws-213000048.html",
         "source": "SB Nation",
@@ -512,91 +646,8 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-7",
-        "headline": "Top 50 St. Louis Cardinals of All Time: #40 Lee Smith",
-        "url": "https://sports.yahoo.com/mlb/articles/top-50-st-louis-cardinals-200000081.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-20T20:00:00Z",
-        "summary": "My countdown of the Cardinals greats has finally reached the top 40 with one of the most underrated closers in MLB history, in my opinion. Lee Smith carried the Cardinals through many late innings in the 90\u2019s and I don\u2019t think he\u2019s gotten nearly the amount of credit that he deserves. Many have noted that [\u2026]",
-        "teams": [
-          "athletics",
-          "cardinals"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-8",
-        "headline": "Angels GM search reportedly down to two finalists. Who are they?",
-        "url": "https://sports.yahoo.com/mlb/articles/angels-gm-search-reportedly-down-195949873.html",
-        "source": "USA TODAY Sports",
-        "source_type": "rss",
-        "published_at": "2026-12-20T19:59:49Z",
-        "summary": "The Angels&#39; front office search is taking shape. Here&#39;s how finalists Mike Groopman and Mike Fitzgerald compare as candidates.",
-        "teams": [
-          "angels",
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "mlb_com-1-7",
-        "headline": "The best baseball players born on Dec. 20",
-        "url": "https://www.mlb.com/news/baseball-birthdays-for-december-20",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-20T05:05:00Z",
-        "summary": "",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-6",
-        "headline": "The best moments of Hall candidate Wright's career",
-        "url": "https://www.mlb.com/news/david-wright-top-moments",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-20T04:17:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-4",
-        "headline": "This is the story of Wrigley Field ... in California?",
-        "url": "https://www.mlb.com/news/history-of-wrigley-field-in-los-angeles",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-20T04:16:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-1",
-        "headline": "The Top 10 records that define baseball",
+        "id": "mlb_com-1-8",
+        "headline": "250 for 250: Top 10 records that define baseball",
         "url": "https://www.mlb.com/news/top-records-that-define-baseball",
         "source": "MLB.com",
         "source_type": "rss",
@@ -605,53 +656,6 @@
         "teams": [
           "athletics"
         ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-3",
-        "headline": "Why Bobby Abreu has Hall of Fame credentials",
-        "url": "https://www.mlb.com/news/bobby-abreu-hall-of-fame-case",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-20T04:12:00Z",
-        "summary": "",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-5",
-        "headline": "The best Minor League promos of 2026 -- one from every organization",
-        "url": "https://www.mlb.com/news/best-minor-league-promos-from-every-farm-system-in-2026",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-20T00:45:17Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-8",
-        "headline": "When Griffey hit the warehouse and stole the Derby show",
-        "url": "https://www.mlb.com/news/ken-griffey-jr-1993-home-run-derby-warehouse",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-19T16:44:01Z",
-        "summary": "",
-        "teams": [],
         "players": [],
         "topics": [
           "mlb"
@@ -693,58 +697,58 @@
       "UNVERIFIED: No probable matchup entries available."
     ],
     "transactions": [
-      "League tx: 2026-12-13: IF Alex Tolosa assigned to Venados de Mazatlan.",
-      "League tx: 2026-12-13: Algodoneros de Guasave placed 1B Alan Lopez on the reserve list.",
-      "League tx: 2026-12-13: Charros de Jalisco activated RHP Irving Vazquez from the reserve list.",
-      "League tx: 2026-12-13: Venados de Mazatlan placed LHP Guillermo Arvizu on the reserve list.",
-      "League tx: 2026-12-13: Venados de Mazatlan placed RHP Raul Carrillo on the reserve list.",
-      "League tx: 2026-12-13: RF Evan Estevez assigned to FCL Yankees.",
-      "League tx: 2026-12-13: Aguilas de Mexicali activated C Brandon Jaime from the reserve list.",
-      "League tx: 2026-12-13: Venados de Mazatlan activated LHP Hector Villalobos.",
-      "League tx: 2026-12-13: Caneros de los Mochis activated RHP Luis Romero from the reserve list.",
-      "League tx: 2026-12-13: Naranjeros de Hermosillo activated RHP Joel Ibarra from the reserve list.",
-      "League tx: 2026-12-13: RHP Jose Trevizo assigned to DSL NYY Yankees.",
-      "League tx: 2026-12-13: Jaguares de Nayarit activated 2B Aldo Nunez from the reserve list.",
-      "League tx: 2026-12-13: Naranjeros de Hermosillo activated RHP Saul Soto from the reserve list.",
-      "League tx: 2026-12-13: Caneros de los Mochis placed RHP Irving Cota on the reserve list.",
-      "League tx: 2026-12-13: Venados de Mazatlan activated RHP Victor Morales from the reserve list.",
-      "League tx: 2026-12-13: Kansas City Royals signed free agent SS Cam Devanney to a minor league contract.",
-      "League tx: 2026-12-13: SS Cam Devanney assigned to Northwest Arkansas Naturals.",
-      "League tx: 2026-12-13: Charros de Jalisco placed RHP Dario Gardea on the reserve list.",
-      "League tx: 2026-12-13: Aguilas de Mexicali placed RHP Yamil Castillo on the reserve list.",
-      "League tx: 2026-12-13: Aguilas de Mexicali activated 2B Roberto Gonzalez from the reserve list.",
-      "League tx: 2026-12-13: Naranjeros de Hermosillo placed RHP Orlando Gonzalez on the reserve list.",
-      "League tx: 2026-12-13: Algodoneros de Guasave activated RHP Edwyn  Valle.",
-      "League tx: 2026-12-13: 1B Luken Baker assigned to Gigantes del Cibao.",
-      "League tx: 2026-12-13: Charros de Jalisco placed 2B Jared Serna on the reserve list.",
-      "League tx: 2026-12-13: Algodoneros de Guasave activated 1B Yael Romero from the reserve list.",
-      "League tx: 2026-12-13: New York Yankees signed free agent RHP Evan Fitterer to a minor league contract.",
-      "League tx: 2026-12-13: RHP Evan Fitterer assigned to Scranton/Wilkes-Barre Highlanders.",
-      "League tx: 2026-12-13: Colorado Rockies signed free agent RHP Jack Little to a minor league contract.",
-      "League tx: 2026-12-13: RHP Jack Little assigned to Albuquerque Isotopes.",
-      "League tx: 2026-12-13: Naranjeros de Hermosillo placed RHP Cristhofer Lozoya on the reserve list.",
-      "League tx: 2026-12-13: Jaguares de Nayarit placed RHP Jose Miranda on the reserve list.",
-      "League tx: 2026-12-13: LHP Ian Medina assigned to Mayos de Navojoa.",
-      "League tx: 2026-12-13: Algodoneros de Guasave placed LHP Demetrio Gutierrez on the reserve list.",
-      "League tx: 2026-12-13: Tomateros de Culiacan activated RHP Pedro Reyes from the reserve list.",
-      "League tx: 2026-12-13: Aguilas de Mexicali placed LHP Alonso Becerra on the reserve list.",
-      "League tx: 2026-12-13: Algodoneros de Guasave placed RHP Nestor Anguamea on the reserve list.",
-      "League tx: 2026-12-13: Venados de Mazatlan placed RHP Hendrick Briones on the reserve list.",
-      "League tx: 2026-12-13: Colorado Rockies signed free agent CF Trei Cruz to a minor league contract.",
-      "League tx: 2026-12-13: CF Trei Cruz assigned to Albuquerque Isotopes.",
-      "League tx: 2026-12-13: Charros de Jalisco activated RHP Axel Munoz from the reserve list.",
-      "League tx: 2026-12-13: Caneros de los Mochis placed RHP Yoan L\u00f3pez on the reserve list.",
-      "League tx: 2026-12-13: Caneros de los Mochis activated RHP Miguel Leon from the reserve list.",
-      "League tx: 2026-12-13: Jaguares de Nayarit placed RHP Adolfo Ramirez on the reserve list.",
-      "League tx: 2026-12-13: Algodoneros de Guasave activated LHP Denny Roman.",
-      "League tx: 2026-12-13: LHP Hector Villalobos loaned to Venados de Mazatlan from Jaguares de Nayarit.",
-      "League tx: 2026-12-13: Algodoneros de Guasave traded RHP Kevin Ribon to Mayos de Navojoa for RHP Edwyn  Valle and LHP Denny Roman.",
-      "League tx: 2026-12-13: Algodoneros de Guasave traded RHP Kevin Ribon to Mayos de Navojoa for RHP Edwyn  Valle and LHP Denny Roman.",
-      "League tx: 2026-12-13: Algodoneros de Guasave traded RHP Kevin Ribon to Mayos de Navojoa for RHP Edwyn  Valle and LHP Denny Roman.",
-      "League tx: 2026-12-13: San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash.",
-      "League tx: 2026-12-13: San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash."
+      "League tx: 2026-12-14: Hartford Yard Goats released RHP Davison Palermo.",
+      "League tx: 2026-12-14: Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract.",
+      "League tx: 2026-12-14: RHP Luke Taggart retired.",
+      "League tx: 2026-12-14: Hudson Valley Renegades released OF Camden Troyer.",
+      "League tx: 2026-12-14: Colorado Rockies signed free agent RHP Adam Kloffenstein to a minor league contract.",
+      "League tx: 2026-12-14: RHP Adam Kloffenstein assigned to Albuquerque Isotopes.",
+      "League tx: 2026-12-14: Miami Marlins signed free agent LHP Tucker Davidson to a minor league contract.",
+      "League tx: 2026-12-14: LHP Tucker Davidson assigned to Jacksonville Jumbo Shrimp.",
+      "League tx: 2026-12-14: C Ren\u00e9 Pinto assigned to Nashville Sounds.",
+      "League tx: 2026-12-14: Toronto Blue Jays signed free agent C Alex Jackson to a minor league contract.",
+      "League tx: 2026-12-14: C Alex Jackson assigned to Buffalo Bisons.",
+      "League tx: 2026-12-14: Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract.",
+      "League tx: 2026-12-14: RHP Cody Bolton assigned to Iowa Cubs.",
+      "League tx: 2026-12-14: RHP Anderson Espinoza assigned to Cardenales de Lara.",
+      "League tx: 2026-12-14: Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract and invited him to spring training.",
+      "League tx: 2026-12-14: RHP Cody Laweryson assigned to Nashville Sounds.",
+      "League tx: 2026-12-14: LHP Brendan O'Donnell assigned to Criollos de Caguas.",
+      "League tx: 2026-12-14: SS Diego Castillo assigned to Criollos de Caguas.",
+      "League tx: 2026-12-14: 3B Nelson Molina assigned to Criollos de Caguas.",
+      "League tx: 2026-12-14: RHP Alejandro Bustamante assigned to Criollos de Caguas.",
+      "League tx: 2026-12-14: RHP Nicholas Padilla assigned to Criollos de Caguas.",
+      "League tx: 2026-12-14: RHP Alex Sanabia assigned to Leones de Ponce.",
+      "League tx: 2026-12-14: LHP Brady Tedesco assigned to Leones de Ponce.",
+      "League tx: 2026-12-14: 3B Dayan Frias assigned to Scranton/Wilkes-Barre Highlanders.",
+      "League tx: 2026-12-14: New York Yankees signed free agent 3B Dayan Frias to a minor league contract.",
+      "League tx: 2026-12-14: Miami Marlins signed free agent C Logan Driscoll to a minor league contract.",
+      "League tx: 2026-12-14: C Logan Driscoll assigned to Jacksonville Jumbo Shrimp.",
+      "League tx: 2026-12-14: Toronto Blue Jays signed free agent SS Rodolfo Castro to a minor league contract.",
+      "League tx: 2026-12-14: SS Rodolfo Castro assigned to Buffalo Bisons.",
+      "League tx: 2026-12-14: Chicago Cubs signed free agent RHP Kasen McCawley to a minor league contract.",
+      "League tx: 2026-12-14: RHP Kasen McCawley assigned to ACL Cubs.",
+      "League tx: 2026-12-15: Charros de Jalisco placed RHP Luis Moreno on the reserve list.",
+      "League tx: 2026-12-15: SS Breizhlander Aristigueta assigned to DSL Braves.",
+      "League tx: 2026-12-15: C Geovanny Planchart assigned to Bravos de Margarita.",
+      "League tx: 2026-12-15: SS Estamy Urena assigned to Gigantes del Cibao.",
+      "League tx: 2026-12-15: RHP Zach Plesac assigned to Leones del Escogido.",
+      "League tx: 2026-12-15: Boston Red Sox signed free agent RHP Alexis D\u00edaz to a minor league contract.",
+      "League tx: 2026-12-15: Tomateros de Culiacan activated 3B Ramiro Pena from the reserve list.",
+      "League tx: 2026-12-15: 1B Vladimir Guerrero Jr. assigned to Tigres del Licey.",
+      "League tx: 2026-12-15: LHP Alberto Baldonado assigned to Tomateros de Culiacan.",
+      "League tx: 2026-12-15: Algodoneros de Guasave placed 2B Victor Rodriguez on the reserve list.",
+      "League tx: 2026-12-15: Atlanta Braves signed free agent C J.J. D'Orazio to a minor league contract.",
+      "League tx: 2026-12-15: C J.J. D'Orazio assigned to Gwinnett Stripers.",
+      "League tx: 2026-12-15: Philadelphia Phillies signed free agent RF Johnathan Rodr\u00edguez to a minor league contract.",
+      "League tx: 2026-12-15: RF Johnathan Rodr\u00edguez assigned to Lehigh Valley IronPigs.",
+      "League tx: 2026-12-15: Algodoneros de Guasave placed 1B Yael Romero on the reserve list.",
+      "League tx: 2026-12-15: RHP Triston McKenzie assigned to Tiburones de La Guaira.",
+      "League tx: 2026-12-15: C Matt O'Neill assigned to Iowa Cubs.",
+      "League tx: 2026-12-15: Jaguares de Nayarit placed 2B Aldo Nunez on the reserve list.",
+      "League tx: 2026-12-15: 2B Wyatt Hoffman retired."
     ],
-    "transactions_total": 330,
+    "transactions_total": 279,
     "debug": {
       "standings": [
         "rows=30"
@@ -753,7 +757,7 @@
         "games=0"
       ],
       "transactions": [
-        "transactions=332"
+        "transactions=281"
       ]
     }
   },
@@ -797,8 +801,6 @@
       "emotion": "Measured",
       "verified_notes": [
         "Standings: Rockies: 58-104 (PCT .358, GB 42.0) [Division]",
-        "Colorado Rockies tx: 2026-12-13: Colorado Rockies signed free agent CF Trei Cruz to a minor league contract.",
-        "Colorado Rockies tx: 2026-12-13: Colorado Rockies signed free agent RHP Jack Little to a minor league contract.",
         "Colorado Rockies tx: 2026-12-14: Colorado Rockies signed free agent RHP Adam Kloffenstein to a minor league contract."
       ],
       "unverified_notes": [
@@ -824,7 +826,7 @@
           "games=0"
         ],
         "rockies_transactions": [
-          "transactions=3"
+          "transactions=1"
         ]
       }
     },
@@ -883,7 +885,7 @@
         "unverified_sample": []
       },
       "league_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-20&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-21&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -896,19 +898,19 @@
         ]
       },
       "league_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-13&endDate=2026-12-20",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-14&endDate=2026-12-21",
         "status": "verified",
         "debug": [
-          "transactions=332"
+          "transactions=281"
         ],
-        "verified_count": 330,
+        "verified_count": 279,
         "unverified_count": 0,
         "verified_sample": [
-          "League tx: 2026-12-13: IF Alex Tolosa assigned to Venados de Mazatlan.",
-          "League tx: 2026-12-13: Algodoneros de Guasave placed 1B Alan Lopez on the reserve list.",
-          "League tx: 2026-12-13: Charros de Jalisco activated RHP Irving Vazquez from the reserve list.",
-          "League tx: 2026-12-13: Venados de Mazatlan placed LHP Guillermo Arvizu on the reserve list.",
-          "League tx: 2026-12-13: Venados de Mazatlan placed RHP Raul Carrillo on the reserve list."
+          "League tx: 2026-12-14: Hartford Yard Goats released RHP Davison Palermo.",
+          "League tx: 2026-12-14: Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract.",
+          "League tx: 2026-12-14: RHP Luke Taggart retired.",
+          "League tx: 2026-12-14: Hudson Valley Renegades released OF Camden Troyer.",
+          "League tx: 2026-12-14: Colorado Rockies signed free agent RHP Adam Kloffenstein to a minor league contract."
         ],
         "unverified_sample": []
       },
@@ -926,7 +928,7 @@
         "unverified_sample": []
       },
       "athletics_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-20&endDate=2026-12-22&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-21&endDate=2026-12-23&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -939,7 +941,7 @@
         ]
       },
       "athletics_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-13&endDate=2026-12-20",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-14&endDate=2026-12-21",
         "status": "unverified",
         "debug": [
           "transactions=0"
@@ -965,7 +967,7 @@
         "unverified_sample": []
       },
       "rockies_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-20&endDate=2026-12-22&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-21&endDate=2026-12-23&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -978,16 +980,14 @@
         ]
       },
       "rockies_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-13&endDate=2026-12-20",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-14&endDate=2026-12-21",
         "status": "verified",
         "debug": [
-          "transactions=3"
+          "transactions=1"
         ],
-        "verified_count": 3,
+        "verified_count": 1,
         "unverified_count": 0,
         "verified_sample": [
-          "Colorado Rockies tx: 2026-12-13: Colorado Rockies signed free agent CF Trei Cruz to a minor league contract.",
-          "Colorado Rockies tx: 2026-12-13: Colorado Rockies signed free agent RHP Jack Little to a minor league contract.",
           "Colorado Rockies tx: 2026-12-14: Colorado Rockies signed free agent RHP Adam Kloffenstein to a minor league contract."
         ],
         "unverified_sample": []
@@ -1006,7 +1006,7 @@
         "unverified_sample": []
       },
       "tigers_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-20&endDate=2026-12-22&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-21&endDate=2026-12-23&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1019,7 +1019,7 @@
         ]
       },
       "tigers_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-13&endDate=2026-12-20",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-14&endDate=2026-12-21",
         "status": "unverified",
         "debug": [
           "transactions=0"
@@ -1134,7 +1134,7 @@
         "unverified_sample": []
       }
     },
-    "generated_utc": "2026-12-21T01:57:17Z"
+    "generated_utc": "2026-12-21T10:21:44Z"
   },
   "bd_bets": {
     "generated_at": "",
