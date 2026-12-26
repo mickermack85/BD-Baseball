@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:15:27Z",
+  "generated_at": "2026-12-26T01:01:18Z",
   "slate_date": "2026-12-25",
   "slate_timezone": "America/Los_Angeles",
   "schema_version": "3.3",
@@ -36,7 +36,7 @@
     "tigers_news": "verified",
     "rockies_news": "verified",
     "curated_news_mlb_com": "verified",
-    "curated_news_espn": "verified",
+    "curated_news_espn": "unverified",
     "curated_news_yahoo_sports": "verified",
     "bd_bets": "source_error"
   },
@@ -68,6 +68,14 @@
           "summary": ""
         },
         {
+          "headline": "Marlins bring holiday cheer to South Florida families",
+          "url": "https://www.mlb.com/news/marlins-neighbors-4-neighbors-holiday-gift-delivery-2026",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-25T22:00:00Z",
+          "summary": ""
+        },
+        {
           "headline": "Here's one stat from each farm system that caught our eye in 2026",
           "url": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
           "source": "MLB.com",
@@ -92,6 +100,14 @@
           "summary": ""
         },
         {
+          "headline": "Baseball wives share keys to business success at MLBPAA summit",
+          "url": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-26T00:05:00Z",
+          "summary": ""
+        },
+        {
           "headline": "These are the most popular Minor Leaguers in each state",
           "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
           "source": "MLB.com",
@@ -106,22 +122,6 @@
           "source_type": "rss",
           "published_at": "2026-12-24T02:27:00Z",
           "summary": "Now Dasher! On Cupid! Hey Rudolph, you're pitching"
-        },
-        {
-          "headline": "Every MLB team's most recent no-hitter",
-          "url": "https://www.mlb.com/news/every-mlb-team-s-last-no-hitter-c276325568",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-24T16:18:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "The Maine Christmas tree farmer who played a pivotal role in discovering Jackie Robinson",
-          "url": "https://www.mlb.com/news/clyde-sukeforth-scouted-jackie-robinson-roberto-clemente",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-25T00:03:00Z",
-          "summary": ""
         }
       ],
       "source_health": {
@@ -393,7 +393,127 @@
     },
     "news_items": [
       {
+        "id": "mlb_com-1-8",
+        "headline": "Baseball wives share keys to business success at MLBPAA summit",
+        "url": "https://www.mlb.com/news/mlbpaa-annual-summit-panel-working-baseball-wives",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-26T00:05:00Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-4",
+        "headline": "Marlins bring holiday cheer to South Florida families",
+        "url": "https://www.mlb.com/news/marlins-neighbors-4-neighbors-holiday-gift-delivery-2026",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2026-12-25T22:00:00Z",
+        "summary": "",
+        "teams": [
+          "marlins"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
         "id": "yahoo_sports-3-1",
+        "headline": "All I Want for Christmas is a Full 2027 Cardinals Baseball Season",
+        "url": "https://sports.yahoo.com/mlb/articles/want-christmas-full-2027-cardinals-220000133.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-25T22:00:00Z",
+        "summary": "I never assume that I speak for others when I express an opinion, but I\u2019m fairly certain that others feel the way I do about one issue. My only desire at the moment as a baseball fan is to get to enjoy a full 2027 St. Louis Cardinals season with no delays or cancellations. As [\u2026]",
+        "teams": [
+          "athletics",
+          "cardinals"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-2",
+        "headline": "Poll: Should Cole Hamels be elected to the Hall of Fame?",
+        "url": "https://sports.yahoo.com/mlb/articles/poll-cole-hamels-elected-hall-214341508.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-25T21:43:41Z",
+        "summary": "Should Cole Hamels be elected to the Hall of Fame?",
+        "teams": [],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-3",
+        "headline": "Fastball",
+        "url": "https://sports.yahoo.com/mlb/articles/fastball-200000371.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-25T20:00:00Z",
+        "summary": "No subject has stirred more debate among baseball fans than the speed of the pitchers\u2019 fastballs. That\u2019s the quote with which this opens, taken from a baseball magazine\u2026 in October 1912. This shows that velocity has been a topic of abiding interest for more than a century. Now, of course, we have an accurate measurement [\u2026]",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-4",
+        "headline": "Merry Christmas, now let\u2019s watch the Braves win the 2021 World Series",
+        "url": "https://sports.yahoo.com/mlb/articles/merry-christmas-now-let-watch-200000647.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-25T20:00:00Z",
+        "summary": "You saw the title. Whether you\u2019re celebrating the holiday or it\u2019s just another Friday for you, let\u2019s celebrate the good times. Who knows how long this video will stay up but yeah, here\u2019s a full length video of Game 6 of the 2021 World Series. Spoiler alert: The Braves win. Merry Christmas, folks. I hope [\u2026]",
+        "teams": [
+          "athletics",
+          "braves"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-5",
+        "headline": "Blue Jays Birthdays: Rickey Henderson",
+        "url": "https://sports.yahoo.com/mlb/articles/blue-jays-birthdays-rickey-henderson-190722939.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2026-12-25T19:07:22Z",
+        "summary": "Hall of Famer Rickey Henderson, who spent just three months as a Blue Jays left fielder, would have turned 68 today. He died in December 2024 from complications of pneumonia. He had asthma and sinus problems, which likely helped the pneumonia along. . He was a Blue Jay for only three months, but that was [\u2026]",
+        "teams": [
+          "athletics",
+          "blue jays"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-6",
         "headline": "2026 Player Review #34 : Adrian Del Castillo",
         "url": "https://sports.yahoo.com/mlb/articles/2026-player-review-34-adrian-170000289.html",
         "source": "SB Nation",
@@ -410,7 +530,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-2",
+        "id": "yahoo_sports-3-7",
         "headline": "Measuring up the St. Louis Cardinals\u2019 young pitching against other MLB teams\u2019 prospects",
         "url": "https://sports.yahoo.com/mlb/articles/measuring-st-louis-cardinals-young-165934526.html",
         "source": "SB Nation",
@@ -428,7 +548,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-3",
+        "id": "yahoo_sports-3-8",
         "headline": "Today in White Sox History: December 25",
         "url": "https://sports.yahoo.com/mlb/articles/today-white-sox-history-december-163000278.html",
         "source": "SB Nation",
@@ -462,60 +582,6 @@
         "priority": 1
       },
       {
-        "id": "yahoo_sports-3-4",
-        "headline": "Wishlist for the 2027 Mariners",
-        "url": "https://sports.yahoo.com/mlb/articles/wishlist-2027-mariners-160000713.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-25T16:00:00Z",
-        "summary": "\u2018Tis the season",
-        "teams": [
-          "athletics",
-          "mariners"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-5",
-        "headline": "Yankees Birthday of the Day: Rickey Henderson",
-        "url": "https://sports.yahoo.com/mlb/articles/yankees-birthday-day-rickey-henderson-160000172.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-25T16:00:00Z",
-        "summary": "Rickey was a Christmas gift to the baseball world.",
-        "teams": [
-          "athletics",
-          "yankees"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-6",
-        "headline": "Christmas morning Rangers things",
-        "url": "https://sports.yahoo.com/mlb/articles/christmas-morning-rangers-things-153123576.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-25T15:31:23Z",
-        "summary": "Some very merry Rangers links.",
-        "teams": [
-          "athletics",
-          "rangers"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
         "id": "mlb_com-1-2",
         "headline": "Best gift each team has ever received",
         "url": "https://www.mlb.com/news/best-gift-for-every-mlb-team",
@@ -531,41 +597,6 @@
           "mlb"
         ],
         "priority": 1
-      },
-      {
-        "id": "yahoo_sports-3-7",
-        "headline": "Friday Rockpile: What Rockies fans really want for Christmas this year",
-        "url": "https://sports.yahoo.com/mlb/articles/friday-rockpile-rockies-fans-really-150000461.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-25T15:00:00Z",
-        "summary": "\u2018Tis the season to rewrite a holiday song",
-        "teams": [
-          "athletics",
-          "rockies"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-8",
-        "headline": "Elephant Rumblings: Merry Christmas!",
-        "url": "https://sports.yahoo.com/mlb/articles/elephant-rumblings-merry-christmas-150000283.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-25T15:00:00Z",
-        "summary": "MLB News Roundup",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
       },
       {
         "id": "mlb_com-1-1",
@@ -585,7 +616,7 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-5",
+        "id": "mlb_com-1-6",
         "headline": "Christy Mathewson in pictures",
         "url": "https://www.mlb.com/news/christy-mathewson-in-pictures",
         "source": "MLB.com",
@@ -600,7 +631,7 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-4",
+        "id": "mlb_com-1-5",
         "headline": "Here's one stat from each farm system that caught our eye in 2026",
         "url": "https://www.mlb.com/news/best-prospect-stat-from-each-mlb-farm-system-2026",
         "source": "MLB.com",
@@ -616,159 +647,6 @@
       },
       {
         "id": "mlb_com-1-7",
-        "headline": "These are the most popular Minor Leaguers in each state",
-        "url": "https://www.mlb.com/news/most-popular-minor-league-players-in-each-state-2026",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-24T05:04:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-8",
-        "headline": "The All-Holiday team of your dreams",
-        "url": "https://www.mlb.com/news/baseball-players-with-holiday-names",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-24T02:27:00Z",
-        "summary": "Now Dasher! On Cupid! Hey Rudolph, you're pitching",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "espn-2-2",
-        "headline": "Manfred, in letter to Congress, says MLB has lost money for seven years",
-        "url": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T23:32:17Z",
-        "summary": "Rob Manfred told Congress on Wednesday that MLB has lost money in seven years while defending its push for a salary cap.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-3",
-        "headline": "Bobby Shantz, '52 AL MVP and 3-time All-Star, dies at 101",
-        "url": "https://www.espn.com/mlb/story/_/id/50869539/bobby-shantz-1952-al-mvp-3-all-star-dies-101",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T23:32:17Z",
-        "summary": "Bobby Shantz, the 1952 Most Valuable Player in the American League and last living member of the Philadelphia Athletics, has died. He was 101.",
-        "teams": [
-          "athletics",
-          "phillies"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-4",
-        "headline": "Sources: Angels significantly pare down candidate list for head of baseball ops",
-        "url": "https://www.espn.com/mlb/story/_/id/50838704/sources-angels-pare-candidate-list-head-baseball-ops",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T23:32:17Z",
-        "summary": "The Angels' new ownership group has significantly pared down the list of candidates for its new head of baseball operations, sources told ESPN.",
-        "teams": [
-          "angels",
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-5",
-        "headline": "MLB does away with Pride Night uniforms, cites 'needless, counterproductive controversy'",
-        "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T23:32:17Z",
-        "summary": "MLB will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Dodgers and Giants had been able to do since 2023.",
-        "teams": [
-          "athletics",
-          "dodgers",
-          "giants"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-6",
-        "headline": "DraftKings sued by California for offering daily fantasy sports contests",
-        "url": "https://www.espn.com/nfl/story/_/id/50852123/california-sues-draftkings-offering-daily-fantasy-contests",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T23:32:17Z",
-        "summary": "California attorney general Rob Bonta on Monday announced a lawsuit against DraftKings, accusing the company of offering daily fantasy sports contests, options that constitute \"unlawful bookmaking, pool setting, and other gambling related activities.\"",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-7",
-        "headline": "After liaison to Latino players resigns, MLBPA chief defends union solidarity",
-        "url": "https://www.espn.com/mlb/story/_/id/50822637/mlbpa-meyer-rips-owners-view-latino-players-break-ranks",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T23:32:17Z",
-        "summary": "MLBPA chief Bruce Meyer told ESPN that he finds it \"offensive\" that owners believe Latino players could break union ranks amid the sport's labor dispute.",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "espn-2-8",
-        "headline": "Sources: MLB, union stick to details as lockout talks end for 2026",
-        "url": "https://www.espn.com/mlb/story/_/id/50811250/mlb-mlbpa-hold-final-cba-talks-year-no-movement",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T23:32:17Z",
-        "summary": "No movement was made toward a deal to end the MLB lockout as the league and players' union held their final talks of the year.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "mlb_com-1-6",
         "headline": "MLB response to Congressional inquiry regarding lockout",
         "url": "https://www.mlb.com/news/mlb-response-to-congressional-inquiry-regarding-lockout",
         "source": "MLB.com",
@@ -781,23 +659,6 @@
           "mlb"
         ],
         "priority": 1
-      },
-      {
-        "id": "espn-2-1",
-        "headline": "A 12-player blockbuster? Cy Young signings? Ranking the biggest MLB Christmas week moves",
-        "url": "https://www.espn.com/mlb/story/_/id/47391685/mlb-offseason-2025-26-rankings-biggest-christmas-week-trades-signings-yamamoto-mcgwire-zito",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-23T12:14:20Z",
-        "summary": "Who says the baseball offseason slows down for the holidays? Let's remember some free agent signings and trades.",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
       }
     ]
   },
@@ -885,7 +746,7 @@
       "League tx: 2026-12-19: Naranjeros de Hermosillo activated RHP Augusto Mendieta from the reserve list.",
       "League tx: 2026-12-19: Caneros de los Mochis placed LHP Erubiel Armenta on the reserve list."
     ],
-    "transactions_total": 203,
+    "transactions_total": 226,
     "debug": {
       "standings": [
         "rows=30"
@@ -894,7 +755,7 @@
         "games=0"
       ],
       "transactions": [
-        "transactions=203"
+        "transactions=226"
       ]
     }
   },
@@ -1038,9 +899,9 @@
         "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-18&endDate=2026-12-25",
         "status": "verified",
         "debug": [
-          "transactions=203"
+          "transactions=226"
         ],
-        "verified_count": 203,
+        "verified_count": 226,
         "unverified_count": 0,
         "verified_sample": [
           "League tx: 2026-12-18: RHP Nabil Crismatt assigned to Tiburones de La Guaira.",
@@ -1235,16 +1096,16 @@
       },
       "curated_news_espn": {
         "url": "https://www.espn.com/espn/rss/mlb/news",
-        "status": "verified",
+        "status": "unverified",
         "debug": [
-          "items=8"
+          "empty_response"
         ],
-        "verified_count": 1,
-        "unverified_count": 0,
-        "verified_sample": [
-          "News items: 8"
-        ],
-        "unverified_sample": []
+        "verified_count": 0,
+        "unverified_count": 1,
+        "verified_sample": [],
+        "unverified_sample": [
+          "UNVERIFIED: News feed response was empty."
+        ]
       },
       "curated_news_yahoo_sports": {
         "url": "https://sports.yahoo.com/mlb/rss.xml",
@@ -1271,7 +1132,7 @@
         "unverified_sample": []
       }
     },
-    "generated_utc": "2026-12-25T19:15:27Z"
+    "generated_utc": "2026-12-26T01:01:18Z"
   },
   "bd_bets": {
     "generated_at": "",
