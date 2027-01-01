@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:50:46Z",
-  "slate_date": "2026-12-31",
+  "generated_at": "2027-01-01T10:53:25Z",
+  "slate_date": "2027-01-01",
   "slate_timezone": "America/Los_Angeles",
   "schema_version": "3.3",
   "sources": {
@@ -8,27 +8,27 @@
     "athletics_news": "https://www.mlb.com/athletics/feeds/news/rss.xml",
     "tigers_news": "https://www.mlb.com/tigers/feeds/news/rss.xml",
     "rockies_news": "https://www.mlb.com/rockies/feeds/news/rss.xml",
-    "league_standings": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-31&hydrate=probablePitcher,team",
-    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-24&endDate=2026-12-31",
-    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-31&endDate=2027-01-02&hydrate=probablePitcher,team",
-    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-24&endDate=2026-12-31",
-    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-31&endDate=2027-01-02&hydrate=probablePitcher,team",
-    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-24&endDate=2026-12-31",
-    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-31&endDate=2027-01-02&hydrate=probablePitcher,team",
-    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-24&endDate=2026-12-31"
+    "league_standings": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2027",
+    "league_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2027-01-01&hydrate=probablePitcher,team",
+    "league_transactions": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-25&endDate=2027-01-01",
+    "athletics_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2027-01-01&endDate=2027-01-03&hydrate=probablePitcher,team",
+    "athletics_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-25&endDate=2027-01-01",
+    "rockies_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2027-01-01&endDate=2027-01-03&hydrate=probablePitcher,team",
+    "rockies_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-25&endDate=2027-01-01",
+    "tigers_schedule": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2027-01-01&endDate=2027-01-03&hydrate=probablePitcher,team",
+    "tigers_transactions": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-25&endDate=2027-01-01"
   },
   "source_status": {
-    "league_standings": "verified",
+    "league_standings": "unverified",
     "league_schedule": "unverified",
     "league_transactions": "verified",
-    "athletics_standings": "verified",
+    "athletics_standings": "unverified",
     "athletics_schedule": "unverified",
     "athletics_transactions": "unverified",
-    "rockies_standings": "verified",
+    "rockies_standings": "unverified",
     "rockies_schedule": "unverified",
     "rockies_transactions": "unverified",
-    "tigers_standings": "verified",
+    "tigers_standings": "unverified",
     "tigers_schedule": "unverified",
     "tigers_transactions": "unverified",
     "league_news": "verified",
@@ -44,11 +44,51 @@
     "league_news": {
       "items": [
         {
-          "headline": "Read my lips: Is this when pitchers began covering their mouths with their gloves?",
-          "url": "https://www.mlb.com/news/origin-of-pitchers-covering-mouths-with-glove",
+          "headline": "10 prospect storylines to watch in 2027",
+          "url": "https://www.mlb.com/news/pipeline-podcast-10-prospect-storylines-in-2027",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-31T03:46:45Z",
+          "published_at": "2026-12-31T22:33:10Z",
+          "summary": ""
+        },
+        {
+          "headline": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
+          "url": "https://www.mlb.com/news/north-dakota-25-inning-scoreless-tie",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2027-01-01T02:52:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "5 reasons Utley belongs in the Hall of Fame",
+          "url": "https://www.mlb.com/news/chase-utley-hall-of-fame-case",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2027-01-01T02:52:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "Best baseball players born on New Year's",
+          "url": "https://www.mlb.com/news/baseball-birthdays-for-january-1",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2027-01-01T05:00:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "Australian Baseball League now available on MLB.TV",
+          "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2026-12-20T01:53:00Z",
+          "summary": ""
+        },
+        {
+          "headline": "How the Tigers won the 1907 AL pennant, in Ty Cobb's words",
+          "url": "https://www.mlb.com/news/ty-cobb-remembers-tigers-winning-1907-pennant",
+          "source": "MLB.com",
+          "source_type": "rss",
+          "published_at": "2027-01-01T02:51:45Z",
           "summary": ""
         },
         {
@@ -60,11 +100,11 @@
           "summary": ""
         },
         {
-          "headline": "10 prospect storylines to watch in 2027",
-          "url": "https://www.mlb.com/news/pipeline-podcast-10-prospect-storylines-in-2027",
+          "headline": "Read my lips: Is this when pitchers began covering their mouths with their gloves?",
+          "url": "https://www.mlb.com/news/origin-of-pitchers-covering-mouths-with-glove",
           "source": "MLB.com",
           "source_type": "rss",
-          "published_at": "2026-12-31T22:33:10Z",
+          "published_at": "2026-12-31T03:46:45Z",
           "summary": ""
         },
         {
@@ -82,46 +122,6 @@
           "source_type": "rss",
           "published_at": "2026-12-30T20:30:00Z",
           "summary": ""
-        },
-        {
-          "headline": "Why Andy Pettitte deserves to be a Hall of Famer",
-          "url": "https://www.mlb.com/news/andy-pettitte-baseball-hall-of-fame-case",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-31T03:16:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "250 for 250: Top 10 in-stadium traditions",
-          "url": "https://www.mlb.com/news/top-in-stadium-traditions-in-baseball-history",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-30T23:59:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "A look back at the biggest stories of the Baseball Traveler's 2026 season",
-          "url": "https://www.mlb.com/news/baseball-traveler-s-year-in-review-2026",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-31T19:07:59Z",
-          "summary": ""
-        },
-        {
-          "headline": "25 of the best baseball movies ever",
-          "url": "https://www.mlb.com/news/best-baseball-movies-of-all-time-c301609142",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-30T23:58:00Z",
-          "summary": ""
-        },
-        {
-          "headline": "Hall of Famer or not, Mark Buehrle was extraordinary",
-          "url": "https://www.mlb.com/news/mark-buehrle-durability-hall-of-fame-ballot",
-          "source": "MLB.com",
-          "source_type": "rss",
-          "published_at": "2026-12-30T05:00:22Z",
-          "summary": "Durable left-hander is one of eight pitchers with 14 straight 200-inning seasons"
         }
       ],
       "source_health": {
@@ -219,19 +219,19 @@
       "tigers": {
         "items": [
           {
+            "headline": "How the Tigers won the 1907 AL pennant, in Ty Cobb's words",
+            "url": "https://www.mlb.com/tigers/news/ty-cobb-remembers-tigers-winning-1907-pennant",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2027-01-01T02:51:45Z",
+            "summary": ""
+          },
+          {
             "headline": "Tigers' all-time roster by best season",
             "url": "https://www.mlb.com/tigers/news/tigers-all-time-single-season-team",
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-12-31T14:46:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "Remembering those the baseball world lost in 2026",
-            "url": "https://www.mlb.com/tigers/news/notable-2026-baseball-deaths",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-31T04:59:30Z",
             "summary": ""
           },
           {
@@ -243,11 +243,11 @@
             "summary": ""
           },
           {
-            "headline": "Tigers\u2019 Top 5 third basemen: Beck\u2019s take",
-            "url": "https://www.mlb.com/tigers/news/tigers-all-time-best-third-basemen",
+            "headline": "Remembering those the baseball world lost in 2026",
+            "url": "https://www.mlb.com/tigers/news/notable-2026-baseball-deaths",
             "source": "MLB.com",
             "source_type": "rss",
-            "published_at": "2026-11-16T03:00:00Z",
+            "published_at": "2026-12-31T04:59:30Z",
             "summary": ""
           },
           {
@@ -256,6 +256,14 @@
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-02-03T15:17:52Z",
+            "summary": ""
+          },
+          {
+            "headline": "Tigers\u2019 Top 5 third basemen: Beck\u2019s take",
+            "url": "https://www.mlb.com/tigers/news/tigers-all-time-best-third-basemen",
+            "source": "MLB.com",
+            "source_type": "rss",
+            "published_at": "2026-11-16T03:00:00Z",
             "summary": ""
           },
           {
@@ -288,14 +296,6 @@
             "source": "MLB.com",
             "source_type": "rss",
             "published_at": "2026-12-21T16:49:00Z",
-            "summary": ""
-          },
-          {
-            "headline": "These 2026 Draft picks could break out in 2027",
-            "url": "https://www.mlb.com/tigers/news/these-2026-draft-picks-could-break-out-in-2027",
-            "source": "MLB.com",
-            "source_type": "rss",
-            "published_at": "2026-12-23T04:38:00Z",
             "summary": ""
           }
         ],
@@ -394,6 +394,161 @@
     "news_items": [
       {
         "id": "yahoo_sports-3-1",
+        "headline": "MLB News Outside the Confines: Happy New Year!",
+        "url": "https://sports.yahoo.com/mlb/articles/mlb-news-outside-confines-happy-100000301.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2027-01-01T10:00:00Z",
+        "summary": "A look back at 2026 and ahead to 2027. An unfortunately look back at 1994. And other baseball news.",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "mlb_com-1-4",
+        "headline": "Best baseball players born on New Year's",
+        "url": "https://www.mlb.com/news/baseball-birthdays-for-january-1",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2027-01-01T05:00:00Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "yahoo_sports-3-2",
+        "headline": "Braves News: Robinson Pi\u00f1a signing, New Year\u2019s Day, and more",
+        "url": "https://sports.yahoo.com/mlb/articles/braves-news-robinson-pi-signing-050000973.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2027-01-01T05:00:00Z",
+        "summary": "Atlanta Braves news and notes from Thursday.",
+        "teams": [
+          "braves"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-3",
+        "headline": "Yankees news: How will the Stanton era end?",
+        "url": "https://sports.yahoo.com/mlb/articles/yankees-news-stanton-era-end-050000306.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2027-01-01T05:00:00Z",
+        "summary": "An inconvenient end for Stanton?; The top sports moments of 2026",
+        "teams": [
+          "yankees"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "mlb_com-1-2",
+        "headline": "A feud between two North Dakota cities spilled over into a baseball game that never ended",
+        "url": "https://www.mlb.com/news/north-dakota-25-inning-scoreless-tie",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2027-01-01T02:52:00Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-3",
+        "headline": "5 reasons Utley belongs in the Hall of Fame",
+        "url": "https://www.mlb.com/news/chase-utley-hall-of-fame-case",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2027-01-01T02:52:00Z",
+        "summary": "",
+        "teams": [
+          "athletics"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "mlb_com-1-6",
+        "headline": "How the Tigers won the 1907 AL pennant, in Ty Cobb's words",
+        "url": "https://www.mlb.com/news/ty-cobb-remembers-tigers-winning-1907-pennant",
+        "source": "MLB.com",
+        "source_type": "rss",
+        "published_at": "2027-01-01T02:51:45Z",
+        "summary": "",
+        "teams": [
+          "tigers"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 1
+      },
+      {
+        "id": "yahoo_sports-3-4",
+        "headline": "2027 South Side Sox Prospect Vote: Round 30",
+        "url": "https://sports.yahoo.com/mlb/articles/2027-south-side-sox-prospect-020903859.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2027-01-01T02:09:03Z",
+        "summary": "Jeral P\u00e9rez was voted our No. 29 prospect; now, who is the 30th-best in the White Sox system?",
+        "teams": [
+          "athletics",
+          "white sox"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-5",
+        "headline": "Purple Row After Dark: Revisiting James\u2019 first article",
+        "url": "https://sports.yahoo.com/mlb/articles/purple-row-dark-revisiting-james-020000236.html",
+        "source": "SB Nation",
+        "source_type": "rss",
+        "published_at": "2027-01-01T02:00:00Z",
+        "summary": "A year after swearing off the Rockies, I found myself writing about reasons for optimism.",
+        "teams": [
+          "athletics",
+          "rockies"
+        ],
+        "players": [],
+        "topics": [
+          "mlb"
+        ],
+        "priority": 2
+      },
+      {
+        "id": "yahoo_sports-3-6",
         "headline": "The Diamondbacks and ABS: Part one, the team",
         "url": "https://sports.yahoo.com/mlb/articles/diamondbacks-abs-part-one-team-010000721.html",
         "source": "SB Nation",
@@ -411,7 +566,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-2",
+        "id": "yahoo_sports-3-7",
         "headline": "Mookie Betts sends loud message to Dodgers fans amid MLB lockout",
         "url": "https://sports.yahoo.com/mlb/articles/mookie-betts-sends-loud-message-230257029.html",
         "source": "NY Post Sports",
@@ -429,7 +584,7 @@
         "priority": 2
       },
       {
-        "id": "mlb_com-1-3",
+        "id": "mlb_com-1-1",
         "headline": "10 prospect storylines to watch in 2027",
         "url": "https://www.mlb.com/news/pipeline-podcast-10-prospect-storylines-in-2027",
         "source": "MLB.com",
@@ -444,7 +599,7 @@
         "priority": 1
       },
       {
-        "id": "yahoo_sports-3-3",
+        "id": "yahoo_sports-3-8",
         "headline": "Have you ever watched The Rick Camp Game in full?",
         "url": "https://sports.yahoo.com/mlb/articles/ever-watched-rick-camp-game-220000096.html",
         "source": "SB Nation",
@@ -459,114 +614,7 @@
         "priority": 2
       },
       {
-        "id": "yahoo_sports-3-4",
-        "headline": "Three New Year\u2019s resolutions for the Washington Nationals entering 2027",
-        "url": "https://sports.yahoo.com/mlb/articles/three-resolutions-washington-nationals-entering-210000082.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-31T21:00:00Z",
-        "summary": "New Year\u2019s resolutions for the Nats include finding consistency, making the bullpen better and making a playoff push",
-        "teams": [
-          "athletics",
-          "nationals"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-5",
-        "headline": "2026 Player Review # 28 : Gerardo Carrillo",
-        "url": "https://sports.yahoo.com/mlb/articles/2026-player-review-28-gerardo-210000102.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-31T21:00:00Z",
-        "summary": "Gerardo Carrillo celebrates after defeating the Pirates in twelfth inning. Aller/Getty Images) | Getty Images Overview.",
-        "teams": [
-          "pirates"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-6",
-        "headline": "Former Giants first-round pick suddenly retires at 28",
-        "url": "https://sports.yahoo.com/mlb/articles/former-giants-first-round-pick-204337820.html",
-        "source": "NY Post Sports",
-        "source_type": "rss",
-        "published_at": "2026-12-31T20:43:37Z",
-        "summary": "A San Francisco Giants outfielder has called it quits. Hunter Bishop, a former first-round pick out of Arizona State, announced he has retired from professional baseball. Bishop shared the news...",
-        "teams": [
-          "athletics",
-          "diamondbacks",
-          "giants"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-7",
-        "headline": "Athletics 2026 Season In Review: Elvis Alvarado",
-        "url": "https://sports.yahoo.com/mlb/articles/athletics-2026-season-review-elvis-203720887.html",
-        "source": "SB Nation",
-        "source_type": "rss",
-        "published_at": "2026-12-31T20:37:20Z",
-        "summary": "Hard-throwing, Command-Challenged Reliever",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "yahoo_sports-3-8",
-        "headline": "Ex-Dodgers All-Star\u2019s former compound with Go Kart track sells for head-turning sum",
-        "url": "https://www.yahoo.com/lifestyle/food-drink/articles/ex-dodgers-star-former-compound-201337235.html",
-        "source": "NY Post Sports",
-        "source_type": "rss",
-        "published_at": "2026-12-31T20:13:37Z",
-        "summary": "Former Los Angeles Dodgers player Andre Ethier&#39;s former compound, featuring go-kart tracks, in Gilbert, Arizona, is shown on Friday, Nov. 14, 2025.The housing market has gone off the rails in...",
-        "teams": [
-          "athletics",
-          "diamondbacks",
-          "dodgers"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 2
-      },
-      {
-        "id": "mlb_com-1-8",
-        "headline": "A look back at the biggest stories of the Baseball Traveler's 2026 season",
-        "url": "https://www.mlb.com/news/baseball-traveler-s-year-in-review-2026",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-31T19:07:59Z",
-        "summary": "",
-        "teams": [
-          "athletics"
-        ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-2",
+        "id": "mlb_com-1-7",
         "headline": "Remembering those the baseball world lost in 2026",
         "url": "https://www.mlb.com/news/notable-2026-baseball-deaths",
         "source": "MLB.com",
@@ -583,7 +631,7 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-1",
+        "id": "mlb_com-1-8",
         "headline": "Read my lips: Is this when pitchers began covering their mouths with their gloves?",
         "url": "https://www.mlb.com/news/origin-of-pitchers-covering-mouths-with-glove",
         "source": "MLB.com",
@@ -598,62 +646,16 @@
         "priority": 1
       },
       {
-        "id": "mlb_com-1-6",
-        "headline": "Why Andy Pettitte deserves to be a Hall of Famer",
-        "url": "https://www.mlb.com/news/andy-pettitte-baseball-hall-of-fame-case",
+        "id": "mlb_com-1-5",
+        "headline": "Australian Baseball League now available on MLB.TV",
+        "url": "https://www.mlb.com/news/australian-baseball-league-on-mlb-tv-for-2026-27-season",
         "source": "MLB.com",
         "source_type": "rss",
-        "published_at": "2026-12-31T03:16:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-4",
-        "headline": "The making of Tim Lincecum, the whirling dervish out of Washington",
-        "url": "https://www.mlb.com/news/tim-lincecum-got-his-pitching-start-at-washington",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-31T00:05:00Z",
+        "published_at": "2026-12-20T01:53:00Z",
         "summary": "",
         "teams": [
-          "athletics",
-          "nationals"
+          "athletics"
         ],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-7",
-        "headline": "250 for 250: Top 10 in-stadium traditions",
-        "url": "https://www.mlb.com/news/top-in-stadium-traditions-in-baseball-history",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-30T23:59:00Z",
-        "summary": "",
-        "teams": [],
-        "players": [],
-        "topics": [
-          "mlb"
-        ],
-        "priority": 1
-      },
-      {
-        "id": "mlb_com-1-5",
-        "headline": "These 10 prospects are one tool away",
-        "url": "https://www.mlb.com/news/potential-breakout-prospects-missing-one-tool",
-        "source": "MLB.com",
-        "source_type": "rss",
-        "published_at": "2026-12-30T20:30:00Z",
-        "summary": "",
-        "teams": [],
         "players": [],
         "topics": [
           "mlb"
@@ -675,17 +677,9 @@
   },
   "league": {
     "headline": "League snapshot from MLB Stats API.",
-    "verified_notes": [
-      "Standings: Rays: 98-64 (PCT .605, GB -) [Division]",
-      "Standings: Yankees: 93-68 (PCT .578, GB 4.5) [Division]",
-      "Standings: Red Sox: 87-75 (PCT .537, GB 11.0) [Division]",
-      "Standings: Orioles: 79-82 (PCT .491, GB 18.5) [Division]",
-      "Standings: Blue Jays: 79-83 (PCT .488, GB 19.0) [Division]",
-      "Standings: Guardians: 85-77 (PCT .525, GB -) [Division]",
-      "Standings: White Sox: 84-78 (PCT .519, GB 1.0) [Division]",
-      "Standings: Twins: 77-85 (PCT .475, GB 8.0) [Division]"
-    ],
+    "verified_notes": [],
     "unverified_notes": [
+      "UNVERIFIED: No standings rows present.",
       "UNVERIFIED: No games scheduled in window."
     ],
     "stories": [
@@ -749,7 +743,7 @@
     "transactions_total": 283,
     "debug": {
       "standings": [
-        "rows=30"
+        "rows=0"
       ],
       "schedule": [
         "games=0"
@@ -763,10 +757,9 @@
     "athletics": {
       "headline": "Athletics source snapshot from MLB Stats API.",
       "emotion": "Measured",
-      "verified_notes": [
-        "Standings: Athletics: 64-98 (PCT .395, GB 17.0) [Division]"
-      ],
+      "verified_notes": [],
       "unverified_notes": [
+        "UNVERIFIED: Standings row for teamId=133 not found.",
         "UNVERIFIED: No scheduled game found for teamId=133 in window.",
         "UNVERIFIED: No Athletics transactions returned in window."
       ],
@@ -778,13 +771,13 @@
         "Promote only verified entries to on-air claims."
       ],
       "source_status": {
-        "athletics_standings": "verified",
+        "athletics_standings": "unverified",
         "athletics_schedule": "unverified",
         "athletics_transactions": "unverified"
       },
       "debug": {
         "athletics_standings": [
-          "rows=30"
+          "rows=0"
         ],
         "athletics_schedule": [
           "games=0"
@@ -797,10 +790,9 @@
     "rockies": {
       "headline": "Colorado Rockies source snapshot from MLB Stats API.",
       "emotion": "Measured",
-      "verified_notes": [
-        "Standings: Rockies: 58-104 (PCT .358, GB 42.0) [Division]"
-      ],
+      "verified_notes": [],
       "unverified_notes": [
+        "UNVERIFIED: Standings row for teamId=115 not found.",
         "UNVERIFIED: No scheduled game found for teamId=115 in window.",
         "UNVERIFIED: No Colorado Rockies transactions returned in window."
       ],
@@ -812,13 +804,13 @@
         "Promote only verified entries to on-air claims."
       ],
       "source_status": {
-        "rockies_standings": "verified",
+        "rockies_standings": "unverified",
         "rockies_schedule": "unverified",
         "rockies_transactions": "unverified"
       },
       "debug": {
         "rockies_standings": [
-          "rows=30"
+          "rows=0"
         ],
         "rockies_schedule": [
           "games=0"
@@ -831,10 +823,9 @@
     "tigers": {
       "headline": "Detroit Tigers source snapshot from MLB Stats API.",
       "emotion": "Measured",
-      "verified_notes": [
-        "Standings: Tigers: 76-86 (PCT .469, GB 9.0) [Division]"
-      ],
+      "verified_notes": [],
       "unverified_notes": [
+        "UNVERIFIED: Standings row for teamId=116 not found.",
         "UNVERIFIED: No scheduled game found for teamId=116 in window.",
         "UNVERIFIED: No Detroit Tigers transactions returned in window."
       ],
@@ -846,13 +837,13 @@
         "Promote only verified entries to on-air claims."
       ],
       "source_status": {
-        "tigers_standings": "verified",
+        "tigers_standings": "unverified",
         "tigers_schedule": "unverified",
         "tigers_transactions": "unverified"
       },
       "debug": {
         "tigers_standings": [
-          "rows=30"
+          "rows=0"
         ],
         "tigers_schedule": [
           "games=0"
@@ -866,24 +857,20 @@
   "debug": {
     "source_health": {
       "league_standings": {
-        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-        "status": "verified",
+        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2027",
+        "status": "unverified",
         "debug": [
-          "rows=30"
+          "rows=0"
         ],
-        "verified_count": 30,
-        "unverified_count": 0,
-        "verified_sample": [
-          "Standings: Rays: 98-64 (PCT .605, GB -) [Division]",
-          "Standings: Yankees: 93-68 (PCT .578, GB 4.5) [Division]",
-          "Standings: Red Sox: 87-75 (PCT .537, GB 11.0) [Division]",
-          "Standings: Orioles: 79-82 (PCT .491, GB 18.5) [Division]",
-          "Standings: Blue Jays: 79-83 (PCT .488, GB 19.0) [Division]"
-        ],
-        "unverified_sample": []
+        "verified_count": 0,
+        "unverified_count": 1,
+        "verified_sample": [],
+        "unverified_sample": [
+          "UNVERIFIED: No standings rows present."
+        ]
       },
       "league_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2026-12-31&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&date=2027-01-01&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -896,7 +883,7 @@
         ]
       },
       "league_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-24&endDate=2026-12-31",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?startDate=2026-12-25&endDate=2027-01-01",
         "status": "verified",
         "debug": [
           "transactions=284"
@@ -913,20 +900,20 @@
         "unverified_sample": []
       },
       "athletics_standings": {
-        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-        "status": "verified",
+        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2027",
+        "status": "unverified",
         "debug": [
-          "rows=30"
+          "rows=0"
         ],
-        "verified_count": 1,
-        "unverified_count": 0,
-        "verified_sample": [
-          "Standings: Athletics: 64-98 (PCT .395, GB 17.0) [Division]"
-        ],
-        "unverified_sample": []
+        "verified_count": 0,
+        "unverified_count": 1,
+        "verified_sample": [],
+        "unverified_sample": [
+          "UNVERIFIED: Standings row for teamId=133 not found."
+        ]
       },
       "athletics_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2026-12-31&endDate=2027-01-02&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=133&startDate=2027-01-01&endDate=2027-01-03&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -939,7 +926,7 @@
         ]
       },
       "athletics_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-24&endDate=2026-12-31",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=133&startDate=2026-12-25&endDate=2027-01-01",
         "status": "unverified",
         "debug": [
           "transactions=0"
@@ -952,20 +939,20 @@
         ]
       },
       "rockies_standings": {
-        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-        "status": "verified",
+        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2027",
+        "status": "unverified",
         "debug": [
-          "rows=30"
+          "rows=0"
         ],
-        "verified_count": 1,
-        "unverified_count": 0,
-        "verified_sample": [
-          "Standings: Rockies: 58-104 (PCT .358, GB 42.0) [Division]"
-        ],
-        "unverified_sample": []
+        "verified_count": 0,
+        "unverified_count": 1,
+        "verified_sample": [],
+        "unverified_sample": [
+          "UNVERIFIED: Standings row for teamId=115 not found."
+        ]
       },
       "rockies_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2026-12-31&endDate=2027-01-02&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=115&startDate=2027-01-01&endDate=2027-01-03&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -978,7 +965,7 @@
         ]
       },
       "rockies_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-24&endDate=2026-12-31",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=115&startDate=2026-12-25&endDate=2027-01-01",
         "status": "unverified",
         "debug": [
           "transactions=0"
@@ -991,20 +978,20 @@
         ]
       },
       "tigers_standings": {
-        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2026",
-        "status": "verified",
+        "url": "https://statsapi.mlb.com/api/v1/standings?leagueId=103,104&season=2027",
+        "status": "unverified",
         "debug": [
-          "rows=30"
+          "rows=0"
         ],
-        "verified_count": 1,
-        "unverified_count": 0,
-        "verified_sample": [
-          "Standings: Tigers: 76-86 (PCT .469, GB 9.0) [Division]"
-        ],
-        "unverified_sample": []
+        "verified_count": 0,
+        "unverified_count": 1,
+        "verified_sample": [],
+        "unverified_sample": [
+          "UNVERIFIED: Standings row for teamId=116 not found."
+        ]
       },
       "tigers_schedule": {
-        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2026-12-31&endDate=2027-01-02&hydrate=probablePitcher,team",
+        "url": "https://statsapi.mlb.com/api/v1/schedule?sportId=1&teamId=116&startDate=2027-01-01&endDate=2027-01-03&hydrate=probablePitcher,team",
         "status": "unverified",
         "debug": [
           "games=0"
@@ -1017,7 +1004,7 @@
         ]
       },
       "tigers_transactions": {
-        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-24&endDate=2026-12-31",
+        "url": "https://statsapi.mlb.com/api/v1/transactions?teamId=116&startDate=2026-12-25&endDate=2027-01-01",
         "status": "unverified",
         "debug": [
           "transactions=0"
@@ -1132,7 +1119,7 @@
         "unverified_sample": []
       }
     },
-    "generated_utc": "2027-01-01T01:50:46Z"
+    "generated_utc": "2027-01-01T10:53:25Z"
   },
   "bd_bets": {
     "generated_at": "",
